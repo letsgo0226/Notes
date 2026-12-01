@@ -1,0 +1,56 @@
+name: ST Omega checkpoint handoff
+on:
+  pull_request:
+    branches: [hsi/binance-spot-risk-auto-review-20261013]
+    paths:
+      - 'research/st_omega/**'
+      - '.github/workflows/trader42-st-omega-continuity.yml'
+permissions:
+  contents: read
+jobs:
+  checkpoint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: |
+          mkdir handoff
+          PYTHONPATH=research/st_omega python3 -c 'from engine import *; save("handoff/state.json",step(initial(),1,"-2","50"))'
+          cd handoff
+          sha256sum state.json > SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: synthetic-checkpoint
+          path: handoff/
+          retention-days: 1
+          if-no-files-found: error
+  resume:
+    needs: checkpoint
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: synthetic-checkpoint
+          path: handoff
+      - run: |
+          (cd handoff && sha256sum -c SHA256SUMS)
+          PYTHONPATH=research/st_omega python3 - <<'PY'
+          from engine import *
+          s = load("handoff/state.json")
+          assert s["tick"] == 1 and s["stopped"] and Decimal(s["pnl"]) == -2
+          try:
+              step(s,2,"0","1")
+          except ValueError:
+              pass
+          else:
+              raise AssertionError("stop bypass")
+          resumed = step(s,2)
+          assert resumed["stopped"] and resumed["tick"] == 2
+          assert resumed["live_armed"] is False and resumed["dry_run"] is True and resumed["kill_switch"] is True
+          PY

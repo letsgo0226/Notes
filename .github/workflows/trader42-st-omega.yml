@@ -1,0 +1,21 @@
+name: Trader42 ST Omega offline
+on:
+  pull_request:
+    branches: [hsi/binance-spot-risk-auto-review-20261013]
+    paths:
+      - 'research/st_omega/**'
+      - '.github/workflows/trader42-st-omega.yml'
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s research/st_omega -v
+      - run: |
+          python3 research/st_omega/engine.py /tmp/st-omega.json
+          python3 research/st_omega/engine.py /tmp/st-omega.json
