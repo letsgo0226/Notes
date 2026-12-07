@@ -1,0 +1,6 @@
+# ST05-V
+All 16 local source files matched GitHub blob IDs. Local verify.py, test_st03.py, test_st04.py and test_st05.py passed. Independent stdlib Base64 decode, SHA-256 check, byte comparison and repack passed. Stored snapshot restored and matched computed operator.
+Core 961 bytes SHA256 7d112ef077ae6552c543a5c27520d06750aa38dab264737765fc0de46c267733.
+Capsule 24249 bytes, Git blob 925fbc54312ed530c581a584a575242054c3ba6b (remote readback matched), SHA256 399feaf6d26d7f4032d53bfd16fa37a3baa2096dc5abfe1686a2bc2ce0455f32. Payload SHA256 bd8fd1a69d729b454ba03ded2e815a4692f591c15054a3eac39fc84814cc59e8.
+Cosmic Harmony WAV generated locally, 96044 bytes, 3 seconds, mono PCM16 16000 Hz, SHA256 c46b1a4018386f77342e92dfbb95b556bb8b6741be0c66c3a1092089bd244a25. Regenerate using python3 st05.py audio Cosmic-Harmony.wav. Audio not committed as binary.
+GAI branch search returned no results; omega search returned related branches but no confirmed GAI scheduler. No workflow dispatch, merge, deployment, permission change or paid service. Capsule covers 16 specified files, not Git history or subsequent reports; external decoder required. No code fix required by executed tests. No remote CI or independent human review.
