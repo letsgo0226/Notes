@@ -1,0 +1,46 @@
+{
+  "protocol": "HSI-PEACE-AV-ARCHIVE/1.0",
+  "run_id": "47797836909",
+  "video_duration_seconds": 895.6,
+  "video_language": "English",
+  "speaker_performance": "STATIC_VISUAL_FALLBACK__NO_LIP_SYNC",
+  "real_world_peace_claim": "NOT_ASSESSED",
+  "scene_count": 18,
+  "outputs": [
+    {
+      "file": "peace_address_english.mp4",
+      "bytes": 14791289,
+      "sha256": "3b2e1d70e864a29b7881135e4f8a04f9ff2856ab1d58652f78cb0e6f6260d6e5"
+    },
+    {
+      "file": "voiceover.en.mp3",
+      "bytes": 6311180,
+      "sha256": "8a59d7eb4dff6227a47d16e07241d5a2cd0ff05ea9306924f269264c6dbd9781"
+    },
+    {
+      "file": "captions.en.srt",
+      "bytes": 20262,
+      "sha256": "fde26f3c25beebce00865f62100e6168733bcd87f2e1af6e33c6cd0f85518c91"
+    },
+    {
+      "file": "transcript.en.md",
+      "bytes": 14610,
+      "sha256": "89b5e25fe8560ffaefd669f78c002d0f2693b7dad8e4b1a8459f7495e3fcf77d"
+    },
+    {
+      "file": "correspondence.json",
+      "bytes": 29471,
+      "sha256": "364955a3ea2d91690e0955d84ecbf32d76ca67ede2ff3966b7da781e821c360f"
+    },
+    {
+      "file": "frame_correspondence.jsonl",
+      "bytes": 2388754,
+      "sha256": "b09b6ab72716267593917b40e175c13211ab6f09a1672e92acae28054f723747"
+    },
+    {
+      "file": "SHA256SUMS",
+      "bytes": 519,
+      "sha256": "8f6516c59d7167805c228034817223680bded262605181fd7185beac3a5314fc"
+    }
+  ]
+}

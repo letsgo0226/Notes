@@ -1,0 +1,774 @@
+{
+  "protocol": "HSI-PEACE-AV-CORRESPONDENCE/1.0",
+  "production": "ORIGINAL_SYNTHETIC_SPEECH",
+  "not_official_footage": true,
+  "not_a_real_political_event": true,
+  "language": "English",
+  "narration": {
+    "requested_engine": "auto",
+    "engine": "edge",
+    "voice": "en-US-AndrewNeural",
+    "fallback": null
+  },
+  "picture": {
+    "type": "ORIGINAL_STATIC_ILLUSTRATED_SCENES_WITH_OPTIONAL_STILL_SPEAKER",
+    "speaker_still": false,
+    "natural_lip_sync": false
+  },
+  "music": {
+    "type": "RULE_BASED_DSP",
+    "semantic_correspondence": "DECLARED_EDITORIAL_RULES_NOT_CAUSAL_PROOF"
+  },
+  "peace_goal_validation": "NOT_EVIDENCE_OF_REAL_WORLD_PEACE",
+  "note": "Scene-to-goal association is normative/editorial; numerical matching cannot prove peace or persuasion.",
+  "video_duration_seconds": 895.6,
+  "video_frames_estimated": 10747,
+  "target_seconds": 600,
+  "original_script_sha256": "f42ec80ee614e291e089a6f428cf3319047e96a670c3dbc39c232d88542b1cb4",
+  "notes_source_inventory": [
+    {
+      "source": "Notes/1",
+      "sha256": "67cca4014a2dda6a1328eee68679bef8111bff1442bc94de3ffcd452eb94d03a"
+    },
+    {
+      "source": "Notes/2",
+      "sha256": "eb8a25bf4203756fe287506a652bd0e1f2dc87c0b0a7f6878e35f68cb26c18e0"
+    },
+    {
+      "source": "Notes/3",
+      "sha256": "6b2a92addfecad366e77c869aa498c44f25f0e531393c3978c06cac11c8e4ee2"
+    },
+    {
+      "source": "Notes/4",
+      "sha256": "84f761ab888ff24e422f1a82a472d76525a32d93fce85aecac5fd700f081a1f5"
+    },
+    {
+      "source": "Notes/5",
+      "sha256": "1c2fef4211fb1a9e629b9730450a947624a716267d248dc2a902c81aa77ef68e"
+    },
+    {
+      "source": "Notes/ATGC_UTM_Fixed_Point/.gitignore",
+      "sha256": "7b1c2cecd920a2266586dc8cf4c49cf7bd794528b5f6c641d2e45e15458d49dd"
+    },
+    {
+      "source": "Notes/ATGC_UTM_Fixed_Point/README.md",
+      "sha256": "fd00155e826ce868f1e2175fa128ef4e49dbe731b31204b5e10c4b063b2d74a8"
+    },
+    {
+      "source": "Notes/ATGC_UTM_Fixed_Point/atgc_utm_fixed_point.sh",
+      "sha256": "9f7dffbef1d0cf6ad5e307f2eb8f3bf1443410ddc98fb4428658a4dc80809056"
+    },
+    {
+      "source": "Notes/ATGC_UTM_Fixed_Point/atgc_utm_fixed_point_daemon.sh",
+      "sha256": "1be976983b44d181dd1d87d1aef7e0691e1cdaaf2f2af55a9cb4fb9f1343f046"
+    },
+    {
+      "source": "Notes/COSMIC_LOVE_Identity_Solver_TM/.gitignore",
+      "sha256": "7c6d807d15832072557bde4322d4d54ef5109fc72b285b0072d011b2e0372a67"
+    },
+    {
+      "source": "Notes/COSMIC_LOVE_Identity_Solver_TM/README.md",
+      "sha256": "ccb06b18650449d32683ffaa81c973c42fc1758e469ef238d551c19fb645946f"
+    },
+    {
+      "source": "Notes/COSMIC_LOVE_Identity_Solver_TM/cosmic_love_identity_solver_daemon.sh",
+      "sha256": "c8b6583c78d8d5521f1b608dc0de9eadbbe33f73aa840f305d86cf6a313fdad9"
+    },
+    {
+      "source": "Notes/COSMIC_LOVE_Identity_Solver_TM/cosmic_love_identity_solver_tm.sh",
+      "sha256": "ecd80e2e8afc6d1daa1b1e3bc404f4f0784c44ee6e2e84089f4815b00502634c"
+    },
+    {
+      "source": "Notes/COSMIC_LOVE_Oscillator_TM/.gitignore",
+      "sha256": "3e28e99263845fc0acbe0c82eb0e85f91d10c64143cc82f7ad20a8f0a374a6c6"
+    },
+    {
+      "source": "Notes/COSMIC_LOVE_Oscillator_TM/README.md",
+      "sha256": "86fe0e116f2b934af5a323cb59cc07eb92dbc4c20d7650c166383a18dfa1672e"
+    },
+    {
+      "source": "Notes/COSMIC_LOVE_Oscillator_TM/cosmic_love_oscillator_daemon.sh",
+      "sha256": "925c2d1806a8191afa46b7483739a00d3ba554b60914af9a330160b887d7b23e"
+    },
+    {
+      "source": "Notes/COSMIC_LOVE_Oscillator_TM/cosmic_love_oscillator_tm.sh",
+      "sha256": "dc9ad4d87275cfd1362f7ff0519824164f7df9af64535846438c3e8f041fc7a9"
+    },
+    {
+      "source": "Notes/COSMIC_LOVE_ZERO_POINT_FIELD_EXPLANATION_20261013.md",
+      "sha256": "bd24a85e782d5b370f12674fbcb65b96811d378da65be37f91cf48432a6d7495"
+    },
+    {
+      "source": "Notes/Diagonal_TM_Enumerator/.gitignore",
+      "sha256": "9b8be220705f7cb16d551c0564f2de93ee419e5ade448c58da880ed01e706c8e"
+    },
+    {
+      "source": "Notes/Diagonal_TM_Enumerator/README.md",
+      "sha256": "165b6857f75634a2e169909adbe1428f664efa0c1312b9dac9ec696c354fb4be"
+    },
+    {
+      "source": "Notes/Diagonal_TM_Enumerator/diagonal_tm_enumerator.sh",
+      "sha256": "c07a32dabdc34f74d77a129c0b56cea7275a06e3ba32a8f8fd68190c7c4ddbbb"
+    },
+    {
+      "source": "Notes/Diagonal_TM_Enumerator/diagonal_tm_enumerator_daemon.sh",
+      "sha256": "61be45f004b4e0d0dab50dbc0a3638dc87e4dcebcfae7b597d590661575ffbf8"
+    },
+    {
+      "source": "Notes/Diagonal_TM_Enumerator/expected_14.txt",
+      "sha256": "a541535a4d215840973ea12ab6d078a7094cb71c157677ca0eced38d2269a96a"
+    },
+    {
+      "source": "Notes/Dolphin_Logos_Riemann_Feedback/README.md",
+      "sha256": "efc6a6937b82162fc0c225a4313f8807793ec320994cbb9fed25df660197370d"
+    },
+    {
+      "source": "Notes/Dolphin_Logos_Riemann_Feedback/dolphin_logos.py",
+      "sha256": "920913f0c393fe6e9ca4d360b6cd61b6683ba8cf0666ba6810de4cad0fa859de"
+    },
+    {
+      "source": "Notes/Dolphin_Logos_Riemann_Feedback/source_config.json",
+      "sha256": "9c48f6bcc5d8220eb694d850ee7ac8b098cb9214f0d0e898b7f37cea596b917d"
+    },
+    {
+      "source": "Notes/Dolphin_Logos_Riemann_Feedback/sources.py",
+      "sha256": "c2fdc5e5037994ff02b65c493b69e8e7a91337763722d9c36502eee4fa944ebd"
+    },
+    {
+      "source": "Notes/Dolphin_Logos_Riemann_Feedback/verification_certificate.json",
+      "sha256": "d5d8602ea4bd046496ba43392ff123e5122d58b64e08b54e1e42a0832bea592b"
+    },
+    {
+      "source": "Notes/Dolphin_Logos_Riemann_Feedback/verify_feedback.py",
+      "sha256": "0de78c40061828f72b80e1102c465698b83ebc2141a01b394c4b24a32ce09813"
+    },
+    {
+      "source": "Notes/HSI_Cosmic_Self_Closure_TM/.gitignore",
+      "sha256": "5e6a9d54617671cc76e063132c74ae7cba351c049b16e7a6d942ccf746f6972f"
+    },
+    {
+      "source": "Notes/HSI_Cosmic_Self_Closure_TM/README.md",
+      "sha256": "de04de6741ffc18e57956c93fcdfb8a1dcf94d973b13cbcac7bba3d6ec6e3365"
+    },
+    {
+      "source": "Notes/HSI_Cosmic_Self_Closure_TM/expected.json",
+      "sha256": "d4342c69625687fb501fbf93cb0935026bef4aae405edfb764723dd4514bac46"
+    },
+    {
+      "source": "Notes/HSI_Cosmic_Self_Closure_TM/hsi_cosmic_self_closure_daemon.sh",
+      "sha256": "cb7051d0a919c3506af6f6ddcb3485a6cd7963ce15a428fdd2683ed1b856af5c"
+    },
+    {
+      "source": "Notes/HSI_Cosmic_Self_Closure_TM/hsi_cosmic_self_closure_tm.sh",
+      "sha256": "5001803eeaa3003892903959db8584449da6df6311a9ad6efdcb355f754ffbec"
+    },
+    {
+      "source": "Notes/HSI_LogicTape_2KB_Release/README.md",
+      "sha256": "b188a9db025fbc009002bb5af02cb70f7ec3b52d6ae7ad4a5452237e4b71e49f"
+    },
+    {
+      "source": "Notes/HSI_LogicTape_2KB_Release/core.py",
+      "sha256": "e20b0e67358af7cc2b3c82308b1a540c2554ac0ff6d7c9e8159334540e084e9f"
+    },
+    {
+      "source": "Notes/HSI_LogicTape_2KB_Release/hsi_logic_tape_2kb.sh",
+      "sha256": "8de38d15dbac873b5a1eeaccdd9828696a90f52197c74183191ead9a34d20b71"
+    },
+    {
+      "source": "Notes/HSI_LogicTape_2KB_Release/simulation_certificate.json",
+      "sha256": "003f3148ea3e86f4defed416fb4faa73744e94952f8704d9414a2bdd67493d0c"
+    },
+    {
+      "source": "Notes/HSI_LogicTape_2KB_Release/test_simulator.py",
+      "sha256": "43899c58dae1420ecfbfebe63d40eb2568a8f84a8acad29406975285e74cba5a"
+    },
+    {
+      "source": "Notes/HSI_LogicTape_2KB_Release/verify_single_tape.py",
+      "sha256": "a48790dee161209a6740af9329a5895bc090d34bd3fd5b5a0c3987eb1374188f"
+    },
+    {
+      "source": "Notes/HSI_Prime_Analytic_2KB_Release/HSI_OriginalXY_POSIX_2KB_OneLiner.sh",
+      "sha256": "679f8118985635ea7eeb963ac92839acd4c97a4d3ada5607339aa2766c189e7d"
+    },
+    {
+      "source": "Notes/HSI_Prime_Analytic_2KB_Release/HSI_OriginalXY_Plaintext_2KB_OneLiner.sh",
+      "sha256": "2b032922bc09019bd55e454d9143e0755c1c7b51d6d4f12f8e315c687c363c31"
+    },
+    {
+      "source": "Notes/HSI_Prime_Analytic_2KB_Release/HSI_OriginalXY_Plaintext_Core.py",
+      "sha256": "b89d0709b161c291c0fb1d9371058b107c735bbfd28212a1a66353ee6523ba7b"
+    },
+    {
+      "source": "Notes/HSI_Prime_Analytic_2KB_Release/HSI_PRIME_ANALYTIC_PLAINTEXT_2KB_BILINGUAL_SPEC.txt",
+      "sha256": "641c0a9fcdff92c068aedfdbabaaa7d92a73c5410e42952ca4eef6b30ce2fc8b"
+    },
+    {
+      "source": "Notes/HSI_Prime_Analytic_2KB_Release/OriginalXY_reference.py",
+      "sha256": "62bb72a9cdcbbcf1d4f529aaa74fc371b02a91f7a2245f38c93a6a8a62174b7c"
+    },
+    {
+      "source": "Notes/HSI_Prime_Analytic_2KB_Release/README.md",
+      "sha256": "a098e36848e66bf9f7a8a00d2131016791a05d847bd70c22b097ab4041bc2317"
+    },
+    {
+      "source": "Notes/HSI_Prime_Analytic_2KB_Release/verification_certificate.json",
+      "sha256": "2753d7ff2247bfb7b90ca5a6042b7cf5e2285fd2eabe8fcf1b52d5544653cdc1"
+    },
+    {
+      "source": "Notes/HSI_Prime_Analytic_2KB_Release/verify_prime_analytic.py",
+      "sha256": "58fda9f5a404c3a58c7f3a4aefdc49396e4c5212c6c2d0e9d7e5af80a7a99f68"
+    },
+    {
+      "source": "Notes/HSI_Sub2K_Program_Synthesizer/README.md",
+      "sha256": "4a8a37160818834197a277de713a05e083515342e933178ad1751d475c36b944"
+    },
+    {
+      "source": "Notes/HSI_Sub2K_Program_Synthesizer/hsi_sub2k_synth.py",
+      "sha256": "f2a9d10a476a3e21842ff213711fe9b27c67c149d3b9677dbf1730f80e720594"
+    },
+    {
+      "source": "Notes/HSI_Sub2K_Program_Synthesizer/verification_certificate.json",
+      "sha256": "f99630efefd85f718eb198d8b1ce898a586fa12916ee92860b1235e792735e41"
+    },
+    {
+      "source": "Notes/HSI_Sub2K_Program_Synthesizer/verify_sub2k_synth.py",
+      "sha256": "1fed23725b6e87c5a72997c9532bd69730a73b8aad9d1350377bbac87d7d3849"
+    },
+    {
+      "source": "Notes/LFP_ATGC_TM/.gitignore",
+      "sha256": "f2d75ecb572bff01b2f598e45ca4f2ff22b3d7e4c4c416fd0478482d4751eb01"
+    },
+    {
+      "source": "Notes/LFP_ATGC_TM/README.md",
+      "sha256": "00d04138dadf35f0f367266fd1181922a1bdafcc59629d6ccd1b4f43bd22d970"
+    },
+    {
+      "source": "Notes/LFP_ATGC_TM/expected.json",
+      "sha256": "d1a102131b4d0abd270b19266123573aa9351434e9c169cfafe724e3dd6a78e1"
+    },
+    {
+      "source": "Notes/LFP_ATGC_TM/lfp_atgc_tm.sh",
+      "sha256": "4b40f48cbf3537ac5f19a55cd3f6d51383fc8a4a5468a23152e18ee642034eea"
+    },
+    {
+      "source": "Notes/LFP_ATGC_TM/lfp_atgc_tm_daemon.sh",
+      "sha256": "0ebbbf1acba8e96f33bb4074b9728cdd4bb1dfe9fe224c0477e59c00675c4ef2"
+    },
+    {
+      "source": "Notes/SRS_Mathematical_Derivation_zh-TW.txt",
+      "sha256": "e5c641b70b07c89facf3c76bc1ba6942e7e9235ca3d9440576db18ce92118b88"
+    }
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "input_sha256": "628ac929229db99ac0d71eaef46a90d631a5c26ba0dc3371678aead505295e3c",
+      "start_seconds": 0.0,
+      "duration_seconds": 43.538,
+      "policy_goal_id": "transparent_argument",
+      "policy_proposal": "open civic reasoning",
+      "music": {
+        "mode": "minor",
+        "mood": "measured",
+        "midi": [
+          45,
+          48,
+          52,
+          57
+        ],
+        "gain_nominal": 0.06,
+        "synthesis": "original deterministic DSP"
+      },
+      "image_sha256": "dea5a4ca374d645ee662acd60feacaee58e7077374d574283c2b165c709352c3",
+      "audio_sha256": "632d7e891b99f85a7c9f199037d9ae6976ca5b0a8bd3ef25e9c782196b38ef08",
+      "music_sha256": "bb0cf593a5dbe9c907b79dc0f4d52cb7b7f38b13dad9f8667222175de5b23f6a",
+      "render_sha256": "106131277182d8d13d57b18a7696fc3ff3461d8ea0eec03313c51c3dcf6a7a01",
+      "lip_sync": {
+        "status": "NOT_GENERATED",
+        "reason": "requires a separately validated performance/lip-sync renderer"
+      }
+    },
+    {
+      "scene": 2,
+      "input_sha256": "294c72e81827f3fdbddc903cef32541db987637ad67978bca23ca0bfc91c2061",
+      "start_seconds": 43.538,
+      "duration_seconds": 46.37,
+      "policy_goal_id": "sovereignty",
+      "policy_proposal": "territorial integrity and international law",
+      "music": {
+        "mode": "minor",
+        "mood": "solemn",
+        "midi": [
+          50,
+          53,
+          57,
+          62
+        ],
+        "gain_nominal": 0.07,
+        "synthesis": "original deterministic DSP"
+      },
+      "image_sha256": "02650af2ec1597562412c0ff1702e56730854e02e86d08acfabfd940cbb5c396",
+      "audio_sha256": "8433b4ecf4c309d34ee04d3ff204421d5ffa535835b553e8e4e87a169100e455",
+      "music_sha256": "56c022b46d67d244e701135f3f079484c601c9d184a64d0c1ee84254f44cd930",
+      "render_sha256": "5ad696badabef3186c97e82115ca4f59eb94e18e6754a0787e7e3b4b20bf2412",
+      "lip_sync": {
+        "status": "NOT_GENERATED",
+        "reason": "requires a separately validated performance/lip-sync renderer"
+      }
+    },
+    {
+      "scene": 3,
+      "input_sha256": "483b68681a3551d42efe3d8d04df3c0e128e51561f39ab3823adeba2c27451d7",
+      "start_seconds": 89.908,
+      "duration_seconds": 46.13,
+      "policy_goal_id": "reliable_ceasefire",
+      "policy_proposal": "security beyond temporary silence",
+      "music": {
+        "mode": "minor",
+        "mood": "solemn",
+        "midi": [
+          46,
+          49,
+          53,
+          58
+        ],
+        "gain_nominal": 0.07,
+        "synthesis": "original deterministic DSP"
+      },
+      "image_sha256": "ec155ff29acbf82bbbe2453abb0cb5e967a29794dab3e67ac9e0d8db93b3b8c5",
+      "audio_sha256": "cd3d1bdc6e039540a96b5d410d2241a9241aff802d2659d85323b6227711b553",
+      "music_sha256": "d35c1c59d9fb652d64d6293ddb27f921b2a08692a873da07b4ea49987f0d3acc",
+      "render_sha256": "c7ca9486b4058efab57608eab7cdcd7e68f17187b90542e6ed5fcda10070cb5f",
+      "lip_sync": {
+        "status": "NOT_GENERATED",
+        "reason": "requires a separately validated performance/lip-sync renderer"
+      }
+    },
+    {
+      "scene": 4,
+      "input_sha256": "171b34fdda159e521eced88d95ee721f4930f26019ab25937d68637e2224ff14",
+      "start_seconds": 136.038,
+      "duration_seconds": 51.146,
+      "policy_goal_id": "human_dignity",
+      "policy_proposal": "equal protection of human life",
+      "music": {
+        "mode": "major",
+        "mood": "warm",
+        "midi": [
+          51,
+          55,
+          58,
+          63
+        ],
+        "gain_nominal": 0.09,
+        "synthesis": "original deterministic DSP"
+      },
+      "image_sha256": "f5618d9bfcaba5b5cf2fe5724f87159f582a87d1dc19387db1bd27e0244d47b8",
+      "audio_sha256": "189d62204b1d2fc6e8c627877dea6b87684c83718c37416da7f9904259385362",
+      "music_sha256": "d6aba02a6b2fc212495597766cbbc89e56441999540fd2766bbd0b748598c76f",
+      "render_sha256": "068521c71ff8f71135c0dc3cd5cd683941f2a288476fdb75b6e8de05a97fb7c0",
+      "lip_sync": {
+        "status": "NOT_GENERATED",
+        "reason": "requires a separately validated performance/lip-sync renderer"
+      }
+    },
+    {
+      "scene": 5,
+      "input_sha256": "2fb234b332cb55afa24073d43899101f44f0cba8bdb020bed798801f14436fb6",
+      "start_seconds": 187.184,
+      "duration_seconds": 49.058,
+      "policy_goal_id": "accountability",
+      "policy_proposal": "justice and durable security",
+      "music": {
+        "mode": "minor",
+        "mood": "steady",
+        "midi": [
+          47,
+          50,
+          54,
+          59
+        ],
+        "gain_nominal": 0.08,
+        "synthesis": "original deterministic DSP"
+      },
+      "image_sha256": "90e7b59091a4672d6269b331d26419b2aac5a8ba8cdea9e104a5ff5f12a08949",
+      "audio_sha256": "612457d0d8dce645cd170d11b0b52862c6442ca4de1928976465680ae74d8a90",
+      "music_sha256": "f1a0b4c19f5829228e76918764b556fdced409baad6cc3b61fe194da552259dc",
+      "render_sha256": "5c8337f9489da6391afdc95a8b45f0c833fe03ee80dee492ea6dc7f8b3b5604e",
+      "lip_sync": {
+        "status": "NOT_GENERATED",
+        "reason": "requires a separately validated performance/lip-sync renderer"
+      }
+    },
+    {
+      "scene": 6,
+      "input_sha256": "9d4c40075aaf0e4f18ec3743d456a5f276138189c4e742fab272b6a1a41e4bf2",
+      "start_seconds": 236.242,
+      "duration_seconds": 51.986,
+      "policy_goal_id": "ceasefire_verification",
+      "policy_proposal": "independent monitoring",
+      "music": {
+        "mode": "minor",
+        "mood": "focused",
+        "midi": [
+          52,
+          55,
+          59,
+          64
+        ],
+        "gain_nominal": 0.06,
+        "synthesis": "original deterministic DSP"
+      },
+      "image_sha256": "6959645556ebd20671a662bc2a3b44f80f9ee51575458c51c181c3de1a2f19cb",
+      "audio_sha256": "783e6d9cbfff959222380436f91a927d3a59c3adae9d74f2e2767fb9f61b6d60",
+      "music_sha256": "7e903c3d6f09431f4b65095b74fd885d907713ef9ad0568711209c8015cd9f02",
+      "render_sha256": "8c7f2d9a8ac79dc49a32af4e2b1662db1e74d53456d66fd461cbacadeaf24905",
+      "lip_sync": {
+        "status": "NOT_GENERATED",
+        "reason": "requires a separately validated performance/lip-sync renderer"
+      }
+    },
+    {
+      "scene": 7,
+      "input_sha256": "71206836ac6f3af73620b56b6909edefef065e580f4a81c6b03954745619d202",
+      "start_seconds": 288.228,
+      "duration_seconds": 54.698,
+      "policy_goal_id": "humanitarian_protection",
+      "policy_proposal": "civilian protection and safe access",
+      "music": {
+        "mode": "minor",
+        "mood": "warm",
+        "midi": [
+          48,
+          51,
+          55,
+          60
+        ],
+        "gain_nominal": 0.09,
+        "synthesis": "original deterministic DSP"
+      },
+      "image_sha256": "36246792ac89a5eb12c2b24e6591fbc7fee7977d4997a4b289a2231a20ef77e2",
+      "audio_sha256": "1025cbcee503cb1a6fcb4bd3bce5e4baf199681a31d59cc48e1197036e922303",
+      "music_sha256": "0ddfe30390b898fe94c426d96a4619a8d55fb4c6360ec12c148815057e199cc2",
+      "render_sha256": "c13069e9256eff311fa5424e98a44de55deefcdad6d908e5059b44b57c159d2a",
+      "lip_sync": {
+        "status": "NOT_GENERATED",
+        "reason": "requires a separately validated performance/lip-sync renderer"
+      }
+    },
+    {
+      "scene": 8,
+      "input_sha256": "48e607398d645b15d610049852dd9cdc88b280368030efaeb1153882855d5a60",
+      "start_seconds": 342.926,
+      "duration_seconds": 54.122,
+      "policy_goal_id": "reconstruction",
+      "policy_proposal": "transparent reconstruction",
+      "music": {
+        "mode": "major",
+        "mood": "resolved",
+        "midi": [
+          53,
+          57,
+          60,
+          65
+        ],
+        "gain_nominal": 0.105,
+        "synthesis": "original deterministic DSP"
+      },
+      "image_sha256": "5355d01286e7684bccdf4583760ac9b3cd15dfadb79eb0c511d7610926f5a274",
+      "audio_sha256": "56c12960cd5186fdd93ad7c669315a569c7fd47185aa615054c1394b53dbfb66",
+      "music_sha256": "90899a0e766cd2b4583e10b9783bfd83f6ac64e2bf95f4563b9746b44746d198",
+      "render_sha256": "3d6d63819f90c333f0e678cc5f40e8c9820885520a3d39ffcae3bde06c0f2687",
+      "lip_sync": {
+        "status": "NOT_GENERATED",
+        "reason": "requires a separately validated performance/lip-sync renderer"
+      }
+    },
+    {
+      "scene": 9,
+      "input_sha256": "d9fbf04cc709e4b451b84f4654ef2713f96c6acc9e07ccf4c5fce226b7017943",
+      "start_seconds": 397.048,
+      "duration_seconds": 50.858,
+      "policy_goal_id": "security_guarantees",
+      "policy_proposal": "testable post-agreement guarantees",
+      "music": {
+        "mode": "minor",
+        "mood": "steady",
+        "midi": [
+          49,
+          52,
+          56,
+          61
+        ],
+        "gain_nominal": 0.08,
+        "synthesis": "original deterministic DSP"
+      },
+      "image_sha256": "477e55a92d95d61671b29f3c1419bd09510d599cb12f3a6caffdc8b87b61898e",
+      "audio_sha256": "607d472ce8e3b2ce347464b65a59dbbd7d6ad9e6490f5d4af1fb048bdf637035",
+      "music_sha256": "1db177800ba212c1bbbd6a797dc68d568ea187e46bcc3799ce313dc7c44691ab",
+      "render_sha256": "3f4cea542a1268a683df4dd7afd8e06177d1b28788b868312113c1eca4df7de3",
+      "lip_sync": {
+        "status": "NOT_GENERATED",
+        "reason": "requires a separately validated performance/lip-sync renderer"
+      }
+    },
+    {
+      "scene": 10,
+      "input_sha256": "885c09890cab38b96c29e44346afbe9859f37028da4f3a5a3811453dca0f444b",
+      "start_seconds": 447.906,
+      "duration_seconds": 54.29,
+      "policy_goal_id": "civic_participation",
+      "policy_proposal": "protected dissent and participation",
+      "music": {
+        "mode": "major",
+        "mood": "warm",
+        "midi": [
+          45,
+          49,
+          52,
+          57
+        ],
+        "gain_nominal": 0.09,
+        "synthesis": "original deterministic DSP"
+      },
+      "image_sha256": "3ac3148fc51f74a91b1114c6f023690913f21811fb2c07e477205364ce26dfcd",
+      "audio_sha256": "78aa3aa2de93d38b3a648bf8cd0452efa3a490213e6b8efc97ea5c11db3be08d",
+      "music_sha256": "3e06cf05c9813524e5127cd201d359582b0b08c32395dcd89aa1b0c786ff1f36",
+      "render_sha256": "657c01150087bbda689db15363b34ea4d605f6bb57a7c2b64e5a774630ada8b0",
+      "lip_sync": {
+        "status": "NOT_GENERATED",
+        "reason": "requires a separately validated performance/lip-sync renderer"
+      }
+    },
+    {
+      "scene": 11,
+      "input_sha256": "9021f117df367083d824e012f804b99f5141461e3bd9175f83a1cd0ae5a55956",
+      "start_seconds": 502.196,
+      "duration_seconds": 50.066,
+      "policy_goal_id": "evidence_integrity",
+      "policy_proposal": "verifiable claims and evidence",
+      "music": {
+        "mode": "minor",
+        "mood": "focused",
+        "midi": [
+          50,
+          53,
+          57,
+          62
+        ],
+        "gain_nominal": 0.06,
+        "synthesis": "original deterministic DSP"
+      },
+      "image_sha256": "c8bbfb3286f2eb7178a8ab7de4dfcd0c1fb40e0038b016e445c8c46fdd9bc933",
+      "audio_sha256": "b998a4dd77336335e30c9591afee815f8b40766f90ee59a92cccc79fb9e7dc99",
+      "music_sha256": "60a3d25bab66e900bbc07cfec26f02fa60b5cd2d2f076e8d4a7e23748a5135f0",
+      "render_sha256": "f1bdeafb07f80cefa35ac0a499dc266505faa746e0f821719c5be3367ccfb690",
+      "lip_sync": {
+        "status": "NOT_GENERATED",
+        "reason": "requires a separately validated performance/lip-sync renderer"
+      }
+    },
+    {
+      "scene": 12,
+      "input_sha256": "d7b30710a7b0d016a685c3c3b7c1534390f615cf3a36b68590cc4ba52973eefa",
+      "start_seconds": 552.262,
+      "duration_seconds": 47.474,
+      "policy_goal_id": "care_and_reason",
+      "policy_proposal": "compassion with accountable institutions",
+      "music": {
+        "mode": "major",
+        "mood": "warm",
+        "midi": [
+          46,
+          50,
+          53,
+          58
+        ],
+        "gain_nominal": 0.09,
+        "synthesis": "original deterministic DSP"
+      },
+      "image_sha256": "37d607f514701de61bcea6e50e7c07c9cccfc380a3d73ae64bd6f73389473805",
+      "audio_sha256": "368c4ae06b9768a2a9f5e1ca0a1b863f52148a3137a394ee2b5136a9e2e52fe0",
+      "music_sha256": "c46474393726658e8d4872dd8d65458b0a86b4a50ffe33e01655fc9d0a359593",
+      "render_sha256": "76d52bd173101f443fe052b5d2a2257766e82d7f866be660911b8961eac0c442",
+      "lip_sync": {
+        "status": "NOT_GENERATED",
+        "reason": "requires a separately validated performance/lip-sync renderer"
+      }
+    },
+    {
+      "scene": 13,
+      "input_sha256": "5e2f9519319a5d2fea26605dc7475b3ebea63b4484481b5ab8e2f5d05f67ff29",
+      "start_seconds": 599.736,
+      "duration_seconds": 50.618,
+      "policy_goal_id": "accountable_dialogue",
+      "policy_proposal": "dialogue respecting sovereignty",
+      "music": {
+        "mode": "minor",
+        "mood": "steady",
+        "midi": [
+          51,
+          54,
+          58,
+          63
+        ],
+        "gain_nominal": 0.08,
+        "synthesis": "original deterministic DSP"
+      },
+      "image_sha256": "a7a1a23c33e19590e9a0f54aa5164c18abea89045a9b2f79ada4bb4fb0f0b213",
+      "audio_sha256": "300ff4e6ce65f5b0c45d65cb16c6a755d40cc0fccbefb8fc636021cb9b74e69a",
+      "music_sha256": "6a899cf47bda9f434eec70042d9a85e52b2314f038158122434e5c81e9406083",
+      "render_sha256": "86ec38b9d8c51cc8d9540d510cb32f2cac7c0b88f43792e549a0cb16f7ac662e",
+      "lip_sync": {
+        "status": "NOT_GENERATED",
+        "reason": "requires a separately validated performance/lip-sync renderer"
+      }
+    },
+    {
+      "scene": 14,
+      "input_sha256": "8ac9dc2436e48c41e0836fe5817ef5645ee8afda28cb78754ea3d8656da2da71",
+      "start_seconds": 650.354,
+      "duration_seconds": 52.082,
+      "policy_goal_id": "citizen_action",
+      "policy_proposal": "nonviolent civic responsibility",
+      "music": {
+        "mode": "major",
+        "mood": "resolved",
+        "midi": [
+          47,
+          51,
+          54,
+          59
+        ],
+        "gain_nominal": 0.105,
+        "synthesis": "original deterministic DSP"
+      },
+      "image_sha256": "36c6c4a328b6b4567bfc4631888f52fbe3ada02035da22be05d30f76c329a0a7",
+      "audio_sha256": "e569ea2ef2a22629d6758cba6570588bb07d9c86c4e061b9ad4abda5e142e49d",
+      "music_sha256": "f73625141d8d5c3c17cc744fcd677b9f3bd2c04f988425b6984df2fdacb9f24f",
+      "render_sha256": "584a1ec2f59cb0410006271f782962212bd93c37342424cae67a1e165838e860",
+      "lip_sync": {
+        "status": "NOT_GENERATED",
+        "reason": "requires a separately validated performance/lip-sync renderer"
+      }
+    },
+    {
+      "scene": 15,
+      "input_sha256": "fa6285d98448521af6dce03a1ecb75562b5f559f583b07dea1b8b7ed6605d550",
+      "start_seconds": 702.436,
+      "duration_seconds": 52.97,
+      "policy_goal_id": "measurable_outcomes",
+      "policy_proposal": "transparent indicators and feedback",
+      "music": {
+        "mode": "minor",
+        "mood": "focused",
+        "midi": [
+          52,
+          55,
+          59,
+          64
+        ],
+        "gain_nominal": 0.06,
+        "synthesis": "original deterministic DSP"
+      },
+      "image_sha256": "eb82ec0c1c399d6539e8b8c03127188656950c299039fbe9973d38f26b84ddff",
+      "audio_sha256": "594e3867de00fc1d7d989c014712f60973732fe35d46fb212df13558d0999fea",
+      "music_sha256": "a5e59ce5c9a27d04e3776e4f88b14ab7b09722fe95fb7b7b76d9cc7dd4ec80bb",
+      "render_sha256": "3611e5a44d66886606dbd45c7962442689574cb0b8f7e3c68eec5370cf91c014",
+      "lip_sync": {
+        "status": "NOT_GENERATED",
+        "reason": "requires a separately validated performance/lip-sync renderer"
+      }
+    },
+    {
+      "scene": 16,
+      "input_sha256": "e8ac22be7a0c3245989df875765c0cd8328144e19c88d4a1c1a8b2df18b47356",
+      "start_seconds": 755.406,
+      "duration_seconds": 46.298,
+      "policy_goal_id": "responsible_hope",
+      "policy_proposal": "hope open to criticism",
+      "music": {
+        "mode": "major",
+        "mood": "warm",
+        "midi": [
+          48,
+          52,
+          55,
+          60
+        ],
+        "gain_nominal": 0.09,
+        "synthesis": "original deterministic DSP"
+      },
+      "image_sha256": "5b77a85ec6c04ae1ecd181ce347c61d6b64573834d0a26bce9f5ead0d6e858d9",
+      "audio_sha256": "cefc7ecbb9524bc68642a84aa1d896b073034ae6155c403c5b4f10013e25d69f",
+      "music_sha256": "6b24edb05f0a42d9e8598b3628a062d167e3dc4944fe155e8d1b8e37d7aa0df2",
+      "render_sha256": "8691156689938880cfc4df3b2855cf1bb71ea975900264f141cec2115f59a58c",
+      "lip_sync": {
+        "status": "NOT_GENERATED",
+        "reason": "requires a separately validated performance/lip-sync renderer"
+      }
+    },
+    {
+      "scene": 17,
+      "input_sha256": "a6ff5d7f9eb568bbef827b62eed8491285a9e22b2e7a3de77ce987a53e9a2fb9",
+      "start_seconds": 801.704,
+      "duration_seconds": 46.658,
+      "policy_goal_id": "public_revision",
+      "policy_proposal": "reasoned disagreement and revision",
+      "music": {
+        "mode": "major",
+        "mood": "warm",
+        "midi": [
+          53,
+          57,
+          60,
+          65
+        ],
+        "gain_nominal": 0.09,
+        "synthesis": "original deterministic DSP"
+      },
+      "image_sha256": "0449a517e6a114b21b5f2ddcfcd7cb9793bf343e5df8ebf7206ea78b8ea0c1b4",
+      "audio_sha256": "7df7bbbcdc601f33282fb83546fff26aa0a1285e0f95eece3f0928ceca827a6f",
+      "music_sha256": "efe7b41ea91b355014f83078ecc0b195f15aab4ae2396517b678e26d6a134406",
+      "render_sha256": "5d1ed6e3e0ffb96f88254a2a4768b1224b0b6c73a603e267a2b23b31aaca5cf8",
+      "lip_sync": {
+        "status": "NOT_GENERATED",
+        "reason": "requires a separately validated performance/lip-sync renderer"
+      }
+    },
+    {
+      "scene": 18,
+      "input_sha256": "c18057167a3d39d11ac2bf48d31a92369099e747a0ac162863e7577fd62115ba",
+      "start_seconds": 848.362,
+      "duration_seconds": 46.994,
+      "policy_goal_id": "peace_as_responsibility",
+      "policy_proposal": "lawful cooperation and continued scrutiny",
+      "music": {
+        "mode": "major",
+        "mood": "resolved",
+        "midi": [
+          49,
+          53,
+          56,
+          61
+        ],
+        "gain_nominal": 0.105,
+        "synthesis": "original deterministic DSP"
+      },
+      "image_sha256": "89d396bdf96a35f634d8c86f33fef785a421fb342733a1c179e43575cb1155ed",
+      "audio_sha256": "5b3001f6ef976dafff223cd78efda5f84d55e84b98a0aac3dae74e60e7aec38e",
+      "music_sha256": "2bc05fe007aa2ca3ff107e7281a2ce459e2955aea7cfdd232ea9655313821a60",
+      "render_sha256": "7e6c92b3ce18ad504171d4c0325316b219199c8c72395e653c41e72ad0254298",
+      "lip_sync": {
+        "status": "NOT_GENERATED",
+        "reason": "requires a separately validated performance/lip-sync renderer"
+      }
+    }
+  ],
+  "sources": [
+    "https://www.un.org/en/about-us/un-charter/full-text",
+    "https://www.icrc.org/en/law-and-policy",
+    "https://ukraine.un.org/en",
+    "https://www.ohchr.org/en/countries/ukraine"
+  ]
+}

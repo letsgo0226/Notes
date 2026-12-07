@@ -2,6 +2,14 @@
   "protocol": "HSI-PEACE-AV-LIBRARY/1.0",
   "runs": [
     {
+      "run_id": "47797836909",
+      "directory": "影音/runs/47797836909",
+      "manifest": "影音/runs/47797836909/manifest.json",
+      "film": "影音/runs/47797836909/peace_address_english.mp4",
+      "duration_seconds": 895.6,
+      "lang": "en"
+    },
+    {
       "run_id": "46397838152",
       "directory": "影音/runs/46397838152",
       "manifest": "影音/runs/46397838152/manifest.json",
