@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "mode": "synthetic_offline",
+  "dimensions": [
+    "time",
+    "space",
+    "information",
+    "epistemic",
+    "causal",
+    "ethical",
+    "possible_worlds",
+    "computation",
+    "operator",
+    "higher_order_operator"
+  ],
+  "tasks": [
+    {
+      "id": "reconstruct",
+      "op": "history",
+      "dims": [
+        "time",
+        "space",
+        "causal"
+      ],
+      "deps": [],
+      "attempts": 1
+    },
+    {
+      "id": "encode",
+      "op": "information",
+      "dims": [
+        "information",
+        "computation"
+      ],
+      "deps": [
+        "reconstruct"
+      ],
+      "attempts": 1
+    },
+    {
+      "id": "alternatives",
+      "op": "counterfactual",
+      "dims": [
+        "possible_worlds",
+        "epistemic",
+        "causal"
+      ],
+      "deps": [
+        "reconstruct"
+      ],
+      "attempts": 1
+    },
+    {
+      "id": "plan",
+      "op": "backward",
+      "dims": [
+        "time",
+        "ethical"
+      ],
+      "deps": [
+        "alternatives"
+      ],
+      "attempts": 1
+    },
+    {
+      "id": "compose",
+      "op": "fixed",
+      "dims": [
+        "operator",
+        "higher_order_operator"
+      ],
+      "deps": [
+        "plan",
+        "encode"
+      ],
+      "attempts": 1
+    },
+    {
+      "id": "retry",
+      "op": "retry_demo",
+      "dims": [
+        "computation"
+      ],
+      "deps": [
+        "compose"
+      ],
+      "attempts": 2
+    },
+    {
+      "id": "exhaust",
+      "op": "failure_demo",
+      "dims": [
+        "computation"
+      ],
+      "deps": [
+        "compose"
+      ],
+      "attempts": 2
+    },
+    {
+      "id": "blocked",
+      "op": "fixed",
+      "dims": [
+        "operator"
+      ],
+      "deps": [
+        "exhaust"
+      ],
+      "attempts": 1
+    }
+  ]
+}
