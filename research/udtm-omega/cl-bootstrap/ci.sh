@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+# Sole CL integration entrypoint. No caller-selectable commands or paths.
+set -euo pipefail
+test "$#" -eq 0
+dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+root="$(cd -- "$dir/../../.." && pwd)"
+cd "$root"
+bash research/gai-umms/smoke.sh
+python3 -B research/udtm-omega/test_udtm.py
+python3 -B research/udtm-omega/runner.py --batch
+bash research/udtm-omega/st02/smoke_cycle.sh
+bash research/udtm-omega/st03/smoke_utt.sh
+bash research/udtm-omega/cl-bootstrap/smoke_bootstrap.sh
+python3 -B research/udtm-omega/cl-bootstrap/verify_entry.py

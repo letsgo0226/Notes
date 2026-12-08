@@ -28,3 +28,16 @@ Eight tests and split-run smoke are appended to the same existing 15-second
 job step. No new workflow, schedule, writable permission, cost dependency,
 artifact upload, merge or activation. The core cannot change policy or
 promote itself.
+
+## Canonical CL research entry
+Only the integration commands are consolidated: the existing Notes
+`cosmic-love-tm` job invokes this directory's `ci.sh` under the same
+aggregate timeout and original events. No other research project becomes
+a separate deployment entry. Existing standalone module commands remain
+available locally for independent reproduction; older workflows are not
+deleted or modified. The module list is data for audit, not a source of
+commands. A separate fixed-path verifier checks manifest membership and both
+exact Quines. Schumann's canonical baseline remains unknown and is not run.
+The entry output confirms research validation only, never auto-admission
+or activation. A future research problem can be registered as open or
+unconverted without implying it has an effective solution.
