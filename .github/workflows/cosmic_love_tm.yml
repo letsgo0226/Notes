@@ -75,6 +75,7 @@ jobs:
           test "$rc" = 124
           cmp run.json expected.json
           echo '{"status":"pass","tm":"self_closure","halted":false}'
+      # Includes offline synthetic node handoffs; no network service or deployment.
       - name: CL Omega canonical bounded research verification
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.ref == 'refs/heads/research/mirror-sip-omega')
         run: timeout -k 2s 15s env -i PATH=/usr/bin:/bin LC_ALL=C bash research/udtm-omega/cl-bootstrap/ci.sh
