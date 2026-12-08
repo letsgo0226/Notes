@@ -3,13 +3,50 @@
   "entrypoint": "research/udtm-omega/cl-bootstrap/ci.sh",
   "authorization": "research_validation_only",
   "modules": [
-    {"id": "CL-Ω", "state": "bootstrap_candidate", "file": "research/udtm-omega/cl-bootstrap/cl_core.py"},
-    {"id": "GAI-Ω", "state": "bounded_fixture", "file": "research/gai-umms/smoke.sh"},
-    {"id": "UTT-Ω", "state": "finite_semantics", "file": "research/udtm-omega/st03/smoke_utt.sh"},
-    {"id": "UDTM-Ω", "state": "bounded_fixture", "file": "research/udtm-omega/test_udtm.py"},
-    {"id": "UMMS-Ω", "state": "bounded_fixture", "file": "research/udtm-omega/units/umms-time.json"},
-    {"id": "TMaaDU", "state": "bounded_fixture", "file": "research/udtm-omega/st02/smoke_cycle.sh"},
-    {"id": "Schumann Machine", "state": "canonical_baseline_unknown", "file": null}
+    {
+      "id": "CL-Ω",
+      "state": "bootstrap_candidate",
+      "file": "research/udtm-omega/cl-bootstrap/cl_core.py"
+    },
+    {
+      "id": "CL-FF-Ω",
+      "state": "bounded_fixture",
+      "file": "research/udtm-omega/cl-bootstrap/field/ff_core.py"
+    },
+    {
+      "id": "GAI-Ω",
+      "state": "bounded_fixture",
+      "file": "research/gai-umms/smoke.sh"
+    },
+    {
+      "id": "UTT-Ω",
+      "state": "finite_semantics",
+      "file": "research/udtm-omega/st03/smoke_utt.sh"
+    },
+    {
+      "id": "UDTM-Ω",
+      "state": "bounded_fixture",
+      "file": "research/udtm-omega/test_udtm.py"
+    },
+    {
+      "id": "UMMS-Ω",
+      "state": "bounded_fixture",
+      "file": "research/udtm-omega/units/umms-time.json"
+    },
+    {
+      "id": "TMaaDU",
+      "state": "bounded_fixture",
+      "file": "research/udtm-omega/st02/smoke_cycle.sh"
+    },
+    {
+      "id": "Schumann Machine",
+      "state": "canonical_baseline_unknown",
+      "file": null
+    }
   ],
-  "not_activated": ["auto_admission","cross_workflow_autonomous_resume","production_schedule"]
+  "not_activated": [
+    "auto_admission",
+    "cross_workflow_autonomous_resume",
+    "production_schedule"
+  ]
 }

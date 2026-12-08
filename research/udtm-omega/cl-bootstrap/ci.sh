@@ -11,4 +11,5 @@ python3 -B research/udtm-omega/runner.py --batch
 bash research/udtm-omega/st02/smoke_cycle.sh
 bash research/udtm-omega/st03/smoke_utt.sh
 bash research/udtm-omega/cl-bootstrap/smoke_bootstrap.sh
+bash research/udtm-omega/cl-bootstrap/field/smoke_field.sh
 python3 -B research/udtm-omega/cl-bootstrap/verify_entry.py
