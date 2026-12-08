@@ -1,0 +1,76 @@
+{
+  "complete": false,
+  "execution_authorized": false,
+  "entries": [
+    {
+      "id": "UCF-Omega",
+      "date": "2026-12-08",
+      "scope": "synthetic multiobjective optimization",
+      "execution_authorized": false,
+      "provenance": "research direction confirmed; independent audit pending"
+    },
+    {
+      "id": "DORA-EDU-Omega",
+      "date": "2026-12-07",
+      "scope": "education resource models",
+      "execution_authorized": false,
+      "provenance": "research direction confirmed; independent audit pending"
+    },
+    {
+      "id": "DORA-NET-Omega",
+      "date": "2026-12-07",
+      "scope": "offline network models",
+      "execution_authorized": false,
+      "provenance": "research direction confirmed; independent audit pending"
+    },
+    {
+      "id": "UPO-Omega",
+      "date": "2026-12-07",
+      "scope": "nonviolent policy comparison",
+      "execution_authorized": false,
+      "provenance": "research direction confirmed; independent audit pending"
+    },
+    {
+      "id": "UHFPC",
+      "date": "2026-11-25",
+      "scope": "fixed point counterexamples",
+      "execution_authorized": false,
+      "provenance": "research direction confirmed; independent audit pending"
+    },
+    {
+      "id": "UFO",
+      "date": "2026-11-24",
+      "scope": "fiscal counterfactuals",
+      "execution_authorized": false,
+      "provenance": "research direction confirmed; independent audit pending"
+    },
+    {
+      "id": "UPA/UPEC",
+      "date": "2026-11-25",
+      "scope": "literature and mathematical models only",
+      "execution_authorized": false,
+      "provenance": "research direction confirmed; independent audit pending"
+    },
+    {
+      "id": "Lottery Omega",
+      "date": "2026-11-25",
+      "scope": "probability models only",
+      "execution_authorized": false,
+      "provenance": "research direction confirmed; independent audit pending"
+    },
+    {
+      "id": "DARC-Net",
+      "date": "2026-11-17",
+      "scope": "authorized continuity models",
+      "execution_authorized": false,
+      "provenance": "research direction confirmed; independent audit pending"
+    },
+    {
+      "id": "MIRROR-SIP-Omega",
+      "date": "2026-12-08",
+      "scope": "finite safety models",
+      "execution_authorized": false,
+      "provenance": "research direction confirmed; independent audit pending"
+    }
+  ]
+}
