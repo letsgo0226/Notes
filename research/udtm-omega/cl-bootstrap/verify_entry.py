@@ -14,6 +14,7 @@ entries=[
  ("CL-S-Ω","bounded_cardinality","research/udtm-omega/cl-bootstrap/solution/core.py"),
  ("DORA-META-Ω","assessment_pending_review","research/udtm-omega/cl-bootstrap/solution/README.md"),
  ("CL-UCF-Ω","offline_network_fixture","research/udtm-omega/cl-bootstrap/field/network/net_core.py"),
+ ("CL-SB-Ω","bounded_self_bootstrap","research/udtm-omega/cl-bootstrap/self/core.sh"),
  ("Schumann Machine","canonical_baseline_unknown",None)]
 def require(ok):
  if not ok: raise ValueError("CL entry verification failed")
@@ -36,8 +37,12 @@ def report():
   b=f.read_bytes()
   require(len(b)<=2048 and b.count(b"\n")==1)
   require(subprocess.check_output([sys.executable,"-IB",str(f)],timeout=3)==b)
+ shell=P/"self/core.sh"
+ raw=shell.read_bytes()
+ require(len(raw)<=2048 and raw.count(b"\n")==1)
+ require(subprocess.check_output(["sh",str(shell)],timeout=3)==raw)
  return {"manifest_sha256":hashlib.sha256(read).hexdigest(),"module_sha256":digests,
          "research_validation_only":True,"schumann":"canonical_baseline_unknown"}
 if __name__=="__main__":
  print(json.dumps(report(),sort_keys=True,ensure_ascii=False))
- print("CL canonical entry PASS: fixed modules only, five exact Quines, unknown preserved")
+ print("CL canonical entry PASS: fixed modules only, six exact Quines, unknown preserved")

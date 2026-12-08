@@ -54,6 +54,11 @@
       "file": "research/udtm-omega/cl-bootstrap/field/network/net_core.py"
     },
     {
+      "id": "CL-SB-Ω",
+      "state": "bounded_self_bootstrap",
+      "file": "research/udtm-omega/cl-bootstrap/self/core.sh"
+    },
+    {
       "id": "Schumann Machine",
       "state": "canonical_baseline_unknown",
       "file": null
