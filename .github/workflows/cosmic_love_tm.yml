@@ -82,4 +82,5 @@ jobs:
             python3 -B research/udtm-omega/test_udtm.py
             python3 -B research/udtm-omega/runner.py --batch
             bash research/udtm-omega/st02/smoke_cycle.sh
+            bash research/udtm-omega/st03/smoke_utt.sh
           '
