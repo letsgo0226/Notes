@@ -12,6 +12,7 @@ on:
       - "Notes/Diagonal_TM_Enumerator/**"
       - "Notes/HSI_Cosmic_Self_Closure_TM/**"
       - ".github/workflows/cosmic_love_tm.yml"
+      - "research/udtm-omega/cl-bootstrap/field/continuity/record.json"
 permissions:
   contents: read
 jobs:
