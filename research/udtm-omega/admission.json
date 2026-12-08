@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "units": [
+    {
+      "id": "udtm-gate",
+      "sha256": "30dd8af5001a881fc67f22b13f5884a87ce54279652fae0923faa362892b4da2",
+      "max_steps": 5,
+      "depends": []
+    },
+    {
+      "id": "gai-retry",
+      "sha256": "aad56f9b47a45764a4309f180a2e6856647d4a57b35a18cd999f008111bbd265",
+      "max_steps": 5,
+      "depends": [
+        "udtm-gate"
+      ]
+    },
+    {
+      "id": "umms-time",
+      "sha256": "b9e448f6365fee2b38c80dae82f827e2385d73a11a68d9ac544145364b0c675a",
+      "max_steps": 8,
+      "depends": []
+    },
+    {
+      "id": "dora-support",
+      "sha256": "2ca559c5ba5bed9db50ccec3574621aba8a5440ad4d071a884504ebf4e5411ed",
+      "max_steps": 8,
+      "depends": []
+    }
+  ]
+}

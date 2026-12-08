@@ -76,4 +76,9 @@ jobs:
           echo '{"status":"pass","tm":"self_closure","halted":false}'
       - name: GAI UMMS bounded synthetic verification
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.ref == 'refs/heads/research/mirror-sip-omega')
-        run: timeout -k 2s 15s env -i PATH=/usr/bin:/bin LC_ALL=C bash research/gai-umms/smoke.sh
+        run: |
+          timeout -k 2s 15s env -i PATH=/usr/bin:/bin LC_ALL=C bash -euc '
+            bash research/gai-umms/smoke.sh
+            python3 -B research/udtm-omega/test_udtm.py
+            python3 -B research/udtm-omega/runner.py --batch
+          '
