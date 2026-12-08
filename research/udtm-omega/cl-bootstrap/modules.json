@@ -39,6 +39,21 @@
       "file": "research/udtm-omega/st02/smoke_cycle.sh"
     },
     {
+      "id": "CL-S-Ω",
+      "state": "bounded_cardinality",
+      "file": "research/udtm-omega/cl-bootstrap/solution/core.py"
+    },
+    {
+      "id": "DORA-META-Ω",
+      "state": "assessment_pending_review",
+      "file": "research/udtm-omega/cl-bootstrap/solution/README.md"
+    },
+    {
+      "id": "CL-UCF-Ω",
+      "state": "offline_network_fixture",
+      "file": "research/udtm-omega/cl-bootstrap/field/network/net_core.py"
+    },
+    {
       "id": "Schumann Machine",
       "state": "canonical_baseline_unknown",
       "file": null

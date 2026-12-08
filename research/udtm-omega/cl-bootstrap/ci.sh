@@ -14,4 +14,5 @@ bash research/udtm-omega/cl-bootstrap/smoke_bootstrap.sh
 bash research/udtm-omega/cl-bootstrap/field/smoke_field.sh
 bash research/udtm-omega/cl-bootstrap/field/continuity/smoke_continuity.sh
 python3 -B research/udtm-omega/cl-bootstrap/field/network/test_network.py
+python3 -I research/udtm-omega/cl-bootstrap/solution/verify.py
 python3 -B research/udtm-omega/cl-bootstrap/verify_entry.py
