@@ -1,0 +1,12 @@
+Builder Python 3.12.16 zlib 1.3.2
+zlib 2957 order-09 (12, 5, 6, 0)
+raw-deflate 2953 tokens (-12, 5, 6, 0)
+lzma-alone 2994 tokens 9
+xz 3049 order-14 5
+selected raw-deflate tokens 2953
+Builder Python 3.13.5 zlib 1.3.1
+zlib 2957 order-09 (12, 5, 6, 0)
+raw-deflate 2953 tokens (-12, 5, 6, 0)
+lzma-alone 2994 tokens 9
+xz 3049 order-14 5
+selected raw-deflate tokens 2953

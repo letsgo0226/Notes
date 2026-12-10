@@ -1,0 +1,7 @@
+Debian Linux; verifier Python 3.13.5, zlib 1.3.1
+2953 bytes, ASCII and one LF; SHA-256 76e696b580b8272f9992a5543b6e228559c548b24a35105cfcdba2020c1ae1c8
+12 shell/locale combinations; second quine generation passed
+1065 signed cases to 385 bits passed; bad input and negative-zero cases passed
+25 independent arithmetic-table replays; width/sign invariance and two loop-edge deletion counterexamples passed
+36 general TM traces plus Gödel, s-m-n, Kleene and blank-tape exact reconstruction passed
+Runtime Python 3.13.5 and 3.12.16: exact shell quine plus signed division smoke passed.
