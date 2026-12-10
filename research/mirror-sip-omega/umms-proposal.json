@@ -1,0 +1,60 @@
+{
+  "schema": "umms-proposal-v1",
+  "status": "pending_verification",
+  "sources": [
+    {
+      "pr": 55,
+      "commit": "558a19dd81e53a7360ea29fb628f481ba570391c"
+    },
+    {
+      "pr": 56,
+      "commit": "2cdd3f713bf11b13599e4a521dea1704c7bb282d"
+    }
+  ],
+  "dimensions": [
+    "time",
+    "space",
+    "information",
+    "epistemic",
+    "causal",
+    "ethical",
+    "operator",
+    "computation"
+  ],
+  "interface": {
+    "required": [
+      "domain",
+      "units",
+      "finite_bound",
+      "mapping",
+      "error_bound",
+      "provenance"
+    ],
+    "unknown": "reject",
+    "physical_action": false
+  },
+  "time": {
+    "past": "recorded or simulated",
+    "future": "conditional scenarios",
+    "inverse": "planning not physical reversal"
+  },
+  "scheduler": {
+    "target": "existing GAI-Omega",
+    "enabled": false,
+    "requires": [
+      "locate existing workflow",
+      "verify runner budget",
+      "verify pinned offline entrypoint",
+      "independent tests",
+      "bounded checkpoint and SHA-256"
+    ],
+    "new_schedule": false
+  },
+  "limits": {
+    "core_bytes": 2048,
+    "network": false,
+    "physical_control": false,
+    "additional_cost": false,
+    "merge": false
+  }
+}

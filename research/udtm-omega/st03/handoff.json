@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "status": "queued_not_admitted",
+  "historical_catalog": "../st02/historical-map.json",
+  "scheduler_reference": "https://github.com/letsgo0226/The-Ultimate-Sirius-M45-One-Liner/pull/91",
+  "jobs": [
+    {"spec": "specs/mirror-veto.json", "scope": "three synthetic review bits", "source": "https://github.com/letsgo0226/Notes/pull/55"},
+    {"spec": "specs/ucf-resource.json", "scope": "four-bit toy resource floor", "source": "https://github.com/letsgo0226/Notes/pull/53"},
+    {"spec": "specs/umms-parity.json", "scope": "four-bit even-parity example", "source": "https://github.com/letsgo0226/Notes/pull/55"}
+  ],
+  "execution_authorized": false,
+  "promotion": "Independent review of spec semantics and source followed by reviewed UDTM admission entry; SHA-256 alone does not grant authority."
+}

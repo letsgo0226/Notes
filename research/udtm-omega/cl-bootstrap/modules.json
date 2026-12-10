@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "entrypoint": "research/udtm-omega/cl-bootstrap/ci.sh",
+  "authorization": "research_validation_only",
+  "modules": [
+    {
+      "id": "CL-Ω",
+      "state": "bootstrap_candidate",
+      "file": "research/udtm-omega/cl-bootstrap/cl_core.py"
+    },
+    {
+      "id": "CL-FF-Ω",
+      "state": "bounded_fixture",
+      "file": "research/udtm-omega/cl-bootstrap/field/ff_core.py"
+    },
+    {
+      "id": "GAI-Ω",
+      "state": "bounded_fixture",
+      "file": "research/gai-umms/smoke.sh"
+    },
+    {
+      "id": "UTT-Ω",
+      "state": "finite_semantics",
+      "file": "research/udtm-omega/st03/smoke_utt.sh"
+    },
+    {
+      "id": "UDTM-Ω",
+      "state": "bounded_fixture",
+      "file": "research/udtm-omega/test_udtm.py"
+    },
+    {
+      "id": "UMMS-Ω",
+      "state": "bounded_fixture",
+      "file": "research/udtm-omega/units/umms-time.json"
+    },
+    {
+      "id": "TMaaDU",
+      "state": "bounded_fixture",
+      "file": "research/udtm-omega/st02/smoke_cycle.sh"
+    },
+    {
+      "id": "CL-S-Ω",
+      "state": "bounded_cardinality",
+      "file": "research/udtm-omega/cl-bootstrap/solution/core.py"
+    },
+    {
+      "id": "DORA-META-Ω",
+      "state": "assessment_pending_review",
+      "file": "research/udtm-omega/cl-bootstrap/solution/README.md"
+    },
+    {
+      "id": "CL-UCF-Ω",
+      "state": "offline_network_fixture",
+      "file": "research/udtm-omega/cl-bootstrap/field/network/net_core.py"
+    },
+    {
+      "id": "CL-SB-Ω",
+      "state": "bounded_self_bootstrap",
+      "file": "research/udtm-omega/cl-bootstrap/self/core.sh"
+    },
+    {
+      "id": "Schumann Machine",
+      "state": "canonical_baseline_unknown",
+      "file": null
+    }
+  ],
+  "not_activated": [
+    "auto_admission",
+    "cross_workflow_autonomous_resume",
+    "production_schedule"
+  ]
+}

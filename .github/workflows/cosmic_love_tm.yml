@@ -12,12 +12,17 @@ on:
       - "Notes/Diagonal_TM_Enumerator/**"
       - "Notes/HSI_Cosmic_Self_Closure_TM/**"
       - ".github/workflows/cosmic_love_tm.yml"
+      - "research/udtm-omega/cl-bootstrap/field/continuity/record.json"
+permissions:
+  contents: read
 jobs:
   verify:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
       - name: Oscillator TM (non-halting, check it is still running after 3s)
         run: |
           cd Notes/COSMIC_LOVE_Oscillator_TM
@@ -70,3 +75,7 @@ jobs:
           test "$rc" = 124
           cmp run.json expected.json
           echo '{"status":"pass","tm":"self_closure","halted":false}'
+      # Includes offline synthetic node handoffs; no network service or deployment.
+      - name: CL Omega canonical bounded research verification
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.ref == 'refs/heads/research/mirror-sip-omega')
+        run: timeout -k 2s 15s env -i PATH=/usr/bin:/bin LC_ALL=C bash research/udtm-omega/cl-bootstrap/ci.sh
