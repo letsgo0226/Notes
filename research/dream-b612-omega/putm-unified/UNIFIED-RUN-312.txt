@@ -1,0 +1,9 @@
+Debian 13.7 / Python 3.12.16
+PUTM_ST_Omega_Unified.sh 3492 56e4eec410e14d0cbdfcf2b3ad511221eb2d6adc9285c0bbc56f6616faaf3427
+12 shell/locale exact reconstructions plus second generation passed
+665 signed arithmetic CLI cases, to 385 bits, passed
+recipe-image reconstruction: 21 bytes 100 rows 61 moves
+20 arithmetic table replays (constant table across widths/signs); 20 general TM traces
+5 independent tape-plan replays: Gödel, inverse, binding and both diagonal constructors
+740 exhaustive small word-table cases
+7 word transition transcripts incl. 4096 digits; 11 malformed words, deleted edge, nested call/stack and fuel counterexamples

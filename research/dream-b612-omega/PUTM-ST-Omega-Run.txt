@@ -1,0 +1,32 @@
+Offline replay (no Actions dispatch)
+3.13.5 zlib 1.3.1
+putm_st08b.py: OK
+verify_putm_st08b.py: OK
+PUTM-ST08-B.md: OK
+putm_st08c.py: OK
+verify_putm_st08c.py: OK
+PUTM-ST08-C.md: OK
+putm_st09.py: OK
+verify_putm_st09.py: OK
+PUTM-ST09.md: OK
+putm_st10.py: OK
+verify_putm_st10.py: OK
+PUTM-ST10.md: OK
+PUTM_ST_Omega.sh: OK
+PUTM_ST_Omega_compact.sh: OK
+putm_omega_cli.py: OK
+putm_compact_src.py: OK
+build_putm_compact.py: OK
+build_putm_omega.py: OK
+verify_putm_omega.py: OK
+verify_putm_omega_all.sh: OK
+PUTM-ST-Omega-Evidence.md: OK
+2044 exhaustive cases PASS
+4352 additions PASS; quine PASS
+ST08-B: 3145 arithmetic cases + 3 boundary/CLI checks PASS
+ST08-C: 65793 exhaustive words + 6 extended round trips + 9 invalid cases PASS
+ST09: 576 specialization cases + 3 invalid/bounded/encoding checks PASS
+ST10: 104 fixed-point checks + 3 tape-image checks PASS; rows=3235, steps=15835, image=6333 B, SHA256=31b81f1ae5f7675c13c0606998808ef1e3e96f08f42a257b63138f76d773cd58
+PUTM_ST_Omega.sh 5568 9c3b30f27740e73341d825c32e2b5af860b56cf5c39feab7720d6f5bd6efa6c4
+PUTM_ST_Omega_compact.sh 2039 4c85e3f8ab815b19df3ea28e71a67522cb79f771f4936b43b397f4b342eda8b6
+ST-Omega: 2 byte-exact shell quines + 110 independent CLI/semantics checks PASS
