@@ -1,0 +1,16 @@
+name: Trader42 offline replay v1
+on:
+  pull_request:
+    branches: ['research/trader42-st-omega']
+    paths: ['research/st_omega/**', '.github/workflows/trader42-replay-v1.yml']
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s research/st_omega -v
