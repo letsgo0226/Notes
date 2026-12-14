@@ -1,0 +1,34 @@
+{
+  "repo": "letsgo0226/Notes",
+  "workflow": ".github/workflows/cosmic_love_tm.yml",
+  "run": 48179656137,
+  "job": 147878892881,
+  "commit": "b430eb9d5fe54cf34679ae435e130d857f1cafe1",
+  "prefix": [
+    1,
+    "b208b34abad371f31c3577cea3e6346811b5cc22bc7165d89f22dbd0ded4c795",
+    2,
+    [
+      [
+        "partial",
+        []
+      ],
+      [
+        "partial",
+        [
+          0,
+          1
+        ]
+      ],
+      [
+        "partial",
+        []
+      ],
+      [
+        "partial",
+        []
+      ]
+    ],
+    "self_pending"
+  ]
+}

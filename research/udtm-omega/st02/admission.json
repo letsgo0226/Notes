@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "units": [
+    {
+      "id": "cl-identity",
+      "sha256": "f44b7f6be9f8d399d3b96336dc77b10feea1d1c68827f890cc727e899fda5b35",
+      "max_steps": 4,
+      "depends": []
+    },
+    {
+      "id": "akasha-record",
+      "sha256": "ad6d4a5a9be8a4adb3b5dad629a988b59d5ca825c49d76e0d9ecebb78985fe8b",
+      "max_steps": 4,
+      "depends": [
+        "cl-identity"
+      ]
+    },
+    {
+      "id": "uhfpc-two-cycle",
+      "sha256": "6bd61273cd24366f9c6e5bd149b9c64c8748976309daf4ff55f8d1c3b08eabf6",
+      "max_steps": 4,
+      "depends": []
+    },
+    {
+      "id": "edrc-filter",
+      "sha256": "71c44fccfe5ee4b25ddbcf73acebc47c288be1e1e8aeb80689f9b5706df6bf1e",
+      "max_steps": 4,
+      "depends": []
+    },
+    {
+      "id": "ucf-transfer",
+      "sha256": "72e80f0d86af65c8e14c96fe5e080802c6ae68e3189c80e07bd2241197f70dbc",
+      "max_steps": 6,
+      "depends": []
+    },
+    {
+      "id": "mirror-veto",
+      "sha256": "0df38fea2fba3fba6d5075a98d93a7a6bdf97377d407fc8199f5f91ede9e4129",
+      "max_steps": 4,
+      "depends": []
+    },
+    {
+      "id": "test-open",
+      "sha256": "72b7abd1d022a6452124003e854cb6fa5a0b2b8367a51bcf3af69adcb56d9a40",
+      "max_steps": 2,
+      "depends": []
+    },
+    {
+      "id": "test-blocked",
+      "sha256": "43a4ac6362a57b933bde8c61e864bff5e0434a444c3734556d27ad26dc72028f",
+      "max_steps": 1,
+      "depends": [
+        "test-open"
+      ]
+    },
+    {
+      "id": "darc-consent",
+      "sha256": "1c44a15a69eee8cf8ccaa6d2acfada89f14f56409eb04c1596a52899b6ac66c6",
+      "max_steps": 4,
+      "depends": []
+    },
+    {
+      "id": "net-copy",
+      "sha256": "902b3f9dcaa5095a4e36e98aaccb19973d28916629a82170287738dd9f03b1b6",
+      "max_steps": 5,
+      "depends": []
+    }
+  ]
+}
