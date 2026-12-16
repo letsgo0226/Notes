@@ -1,0 +1,5 @@
+Independent standalone replay:
+PUTM_ST_Omega.sh 2031 20177adf833a391d6c909023d1440e1dee1d8b5634ea01a521e9969c23ed5982
+PUTM_ST_Omega_V_ascii.sh 2349 4d2e0f4dbad76e12609aeece1ee92c45a6357897e5f1994c971852075bab1299
+800 signed binary arithmetic cases + malformed/negative-zero/ASCII parity PASS
+48 differential TM traces; two exact blank-tape reconstructions; bounded specialization and fixed-point checks PASS

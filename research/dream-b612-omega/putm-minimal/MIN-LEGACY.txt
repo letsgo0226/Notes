@@ -1,0 +1,18 @@
+== verify.py ==
+b39cf46825f723590a354916062f7dddedea087bf6ecef9130923a845c97a072
+exit=0
+== verify_st03.py ==
+PASS: 81 higher and 243 vector checks; quine, hash, encoding
+exit=0
+== verify_putm_st04.py ==
+PASS: 256 products, 256 rational sums, 259 codecs, 1 TM, quine and size
+exit=0
+== verify_putm_st05v.py ==
+PASS: 256 products, 256 sums, 259 codecs, 4 CLI, 6 invalid; quine and size 406fa0d96d7a7dd5276333d6348f09988ed6a27bbfa0800f8564408861be3ce9
+exit=0
+== verify_putm_st06c.py ==
+511 restricted quines; 4 invalid rules
+exit=0
+== verify_putm_st07c.py ==
+513 round trips; 10 invalid cases; byte-exact quine; SHA-256 PASS
+exit=0

@@ -1,0 +1,5 @@
+zlib 3496 order-06 (12, 6, 6, 0)
+raw-deflate 3492 order-06 (-12, 6, 8, 0)
+lzma-alone 3526 order-20 5
+xz 3584 tokens 5
+selected PUTM_ST_Omega_Unified.sh raw-deflate order-06 3492
