@@ -1,0 +1,2 @@
+# CL–AKASHA–Ω
+Research only. Everything denotes finite computable histories. `scan` queries one encoded machine and finite budget. `all` is theoretical and impractically slow. Self decoding is not inference of host source; unvisited rules are unidentifiable. Run `python3 research/cl-akasha-omega/verify.py` offline. Cross-workflow checkpointing and GAI–Ω scheduler integration remain pending; do not merge or deploy. No paid resources or permission changes.
