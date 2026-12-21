@@ -1,0 +1,2 @@
+# DORA-NET-Omega
+Offline research only. Run `sh core.sh 8` in an empty working directory, then `python3 verify.py dora-state.zip core.sh`. Run `sh core.sh > recovered.sh` and compare with `cmp core.sh recovered.sh`. Nodes are simulated IDs, not devices. SHA-256 checks integrity, not authorization. No network, credentials, deployment, scheduler or paid services. GAI-Omega integration proposal: consume verified state.json as a bounded research artifact only after separate review; no live integration yet. Tests and independent review pending.
