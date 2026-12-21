@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "complete": false,
+  "policy": "Candidate identifiers only; verify public provenance and active authorization before execution. No private records. No live trading, betting, clinical experiments or infrastructure control.",
+  "objectives": [
+    {
+      "id": "UCF-Omega",
+      "status": "pending_provenance_review",
+      "execution": false
+    },
+    {
+      "id": "GAI-Omega",
+      "status": "pending_provenance_review",
+      "execution": false
+    },
+    {
+      "id": "CL-Omega",
+      "status": "pending_provenance_review",
+      "execution": false
+    },
+    {
+      "id": "CL-AKASHA-Omega",
+      "status": "pending_provenance_review",
+      "execution": false
+    },
+    {
+      "id": "UHFPC",
+      "status": "pending_provenance_review",
+      "execution": false
+    },
+    {
+      "id": "DARC-Net",
+      "status": "pending_provenance_review",
+      "execution": false
+    },
+    {
+      "id": "UFO",
+      "status": "pending_provenance_review",
+      "execution": false
+    },
+    {
+      "id": "EDRC-Omega",
+      "status": "pending_provenance_review",
+      "execution": false
+    },
+    {
+      "id": "PHILO-Omega",
+      "status": "pending_provenance_review",
+      "execution": false
+    },
+    {
+      "id": "PLEIADES-Omega",
+      "status": "pending_provenance_review",
+      "execution": false
+    },
+    {
+      "id": "DORA-NET-Omega",
+      "status": "pending_provenance_review",
+      "execution": false
+    },
+    {
+      "id": "DORA-EDU-Omega",
+      "status": "pending_provenance_review",
+      "execution": false
+    },
+    {
+      "id": "Schumann-Machine",
+      "status": "pending_provenance_review",
+      "execution": false
+    },
+    {
+      "id": "ST-Omega",
+      "status": "pending_provenance_review",
+      "execution": false
+    },
+    {
+      "id": "L-Omega",
+      "status": "pending_provenance_review",
+      "execution": false
+    },
+    {
+      "id": "Trader-42",
+      "status": "pending_provenance_review",
+      "execution": false
+    },
+    {
+      "id": "UPA",
+      "status": "pending_provenance_review",
+      "execution": false
+    },
+    {
+      "id": "UPEC",
+      "status": "pending_provenance_review",
+      "execution": false
+    },
+    {
+      "id": "LOC",
+      "status": "pending_provenance_review",
+      "execution": false
+    },
+    {
+      "id": "SOSC",
+      "status": "pending_provenance_review",
+      "execution": false
+    },
+    {
+      "id": "FUHPC",
+      "status": "pending_provenance_review",
+      "execution": false
+    },
+    {
+      "id": "UEPP",
+      "status": "pending_provenance_review",
+      "execution": false
+    },
+    {
+      "id": "CCSTC",
+      "status": "pending_provenance_review",
+      "execution": false
+    },
+    {
+      "id": "UPGC",
+      "status": "pending_provenance_review",
+      "execution": false
+    },
+    {
+      "id": "UMHC",
+      "status": "pending_provenance_review",
+      "execution": false
+    },
+    {
+      "id": "UCMC",
+      "status": "pending_provenance_review",
+      "execution": false
+    },
+    {
+      "id": "Dolphin-Conjecture",
+      "status": "pending_provenance_review",
+      "execution": false
+    },
+    {
+      "id": "Resurrection-Grounding",
+      "status": "pending_provenance_review",
+      "execution": false
+    },
+    {
+      "id": "Complete-Immortality",
+      "status": "pending_provenance_review",
+      "execution": false
+    },
+    {
+      "id": "Universal-Peace",
+      "status": "pending_provenance_review",
+      "execution": false
+    }
+  ]
+}
