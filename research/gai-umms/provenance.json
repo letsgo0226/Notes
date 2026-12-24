@@ -1,0 +1,246 @@
+{
+  "schema": 1,
+  "complete": false,
+  "execution_authorized": false,
+  "notes_main": "a8ceb72b1ac49d6f7c64e5854115d081236eb326",
+  "seed_ref": {
+    "repository": "letsgo0226/Notes",
+    "pr": 55,
+    "head": "be70ceeee1d07be7e1fa09e9df6b0c00b29bd309",
+    "blob_shas": [
+      "4c7dde2aedb5559bc876e55bf2701d8367e0f9d0",
+      "cd65e4e23434a78f0e5cced3ace9fe6eb25b4622"
+    ]
+  },
+  "entries": [
+    {
+      "id": "GAI-Ω",
+      "repository": "letsgo0226/The-Ultimate-Sirius-M45-One-Liner",
+      "pr": 91,
+      "sha": "c6be8d56406e2a9a655f375ed96d62eeead03b58",
+      "evidence": "draft-artifact",
+      "execution_eligible": false
+    },
+    {
+      "id": "UMS-Ω",
+      "repository": "letsgo0226/Notes",
+      "pr": 55,
+      "sha": "be70ceeee1d07be7e1fa09e9df6b0c00b29bd309",
+      "evidence": "seed",
+      "execution_eligible": false
+    },
+    {
+      "id": "UMMS-Ω",
+      "repository": "letsgo0226/Notes",
+      "pr": 55,
+      "sha": "be70ceeee1d07be7e1fa09e9df6b0c00b29bd309",
+      "evidence": "proposal",
+      "execution_eligible": false
+    },
+    {
+      "id": "MIRROR-SIP-Ω",
+      "repository": "letsgo0226/Notes",
+      "pr": 55,
+      "sha": "be70ceeee1d07be7e1fa09e9df6b0c00b29bd309",
+      "evidence": "draft-artifact",
+      "execution_eligible": false
+    },
+    {
+      "id": "DORA-Ω",
+      "repository": "letsgo0226/Notes",
+      "pr": 56,
+      "sha": "2cdd3f713bf11b13599e4a521dea1704c7bb282d",
+      "evidence": "draft-artifact",
+      "execution_eligible": false
+    },
+    {
+      "id": "DORA-EDU-Ω",
+      "repository": "letsgo0226/M45-Doraemon",
+      "pr": 4,
+      "sha": "02c6beece43edf5328d3c8ecb2b90a317540c132",
+      "evidence": "draft-artifact",
+      "execution_eligible": false
+    },
+    {
+      "id": "DORA-NET-Ω",
+      "repository": "letsgo0226/Notes",
+      "pr": 50,
+      "sha": "9e021d7ec3568572c3e64f2103b42dd528d3a939",
+      "evidence": "draft-artifact",
+      "execution_eligible": false
+    },
+    {
+      "id": "CL-Ω",
+      "repository": "letsgo0226/The-Ultimate-Sirius-M45-One-Liner",
+      "pr": 92,
+      "sha": "2335dbcab29dca3c2e83b5b670c251ec136c1aa8",
+      "evidence": "draft-artifact",
+      "execution_eligible": false
+    },
+    {
+      "id": "CL-AKASHA-Ω",
+      "repository": "letsgo0226/Notes",
+      "pr": 48,
+      "sha": "2fdef835e7c3284042fa91bcf9d7dbbf2117ef0b",
+      "evidence": "draft-artifact",
+      "execution_eligible": false
+    },
+    {
+      "id": "UHFPC",
+      "repository": "letsgo0226/Notes",
+      "pr": 55,
+      "sha": "be70ceeee1d07be7e1fa09e9df6b0c00b29bd309",
+      "evidence": "seed",
+      "execution_eligible": false
+    },
+    {
+      "id": "UCF-Ω",
+      "repository": "letsgo0226/Notes",
+      "pr": 53,
+      "sha": "b2ee4baf549fdd8c5d4d1db5e1dc8f19149c6750",
+      "evidence": "draft-artifact",
+      "execution_eligible": false
+    },
+    {
+      "id": "UPO-Ω",
+      "repository": "letsgo0226/The-Ultimate-Sirius-M45-One-Liner",
+      "pr": 80,
+      "sha": "a6a17c930aadb8dc7f28ecaee7da3c97a7e4bb4e",
+      "evidence": "draft-artifact",
+      "execution_eligible": false
+    },
+    {
+      "id": "UFO",
+      "repository": "letsgo0226/Notes",
+      "pr": 55,
+      "sha": "be70ceeee1d07be7e1fa09e9df6b0c00b29bd309",
+      "evidence": "seed-only",
+      "execution_eligible": false
+    },
+    {
+      "id": "UPA/UPEC",
+      "repository": "letsgo0226/Notes",
+      "pr": 55,
+      "sha": "be70ceeee1d07be7e1fa09e9df6b0c00b29bd309",
+      "evidence": "seed-only",
+      "execution_eligible": false
+    },
+    {
+      "id": "Lottery Omega",
+      "repository": "letsgo0226/Notes",
+      "pr": 55,
+      "sha": "be70ceeee1d07be7e1fa09e9df6b0c00b29bd309",
+      "evidence": "probability-seed-only",
+      "execution_eligible": false
+    },
+    {
+      "id": "DARC-Net",
+      "repository": "letsgo0226/The-Ultimate-Sirius-M45-One-Liner",
+      "pr": 65,
+      "sha": "467d11cb07ec179e905e1cf45b624f41b1499637",
+      "evidence": "bridge-candidate",
+      "execution_eligible": false
+    },
+    {
+      "id": "PLEIADES-Ω",
+      "repository": "letsgo0226/Notes",
+      "pr": 51,
+      "sha": "40fc57ae50062777671348279740e129cd77b3f2",
+      "evidence": "draft-artifact",
+      "execution_eligible": false
+    },
+    {
+      "id": "EDRC-Ω",
+      "repository": "letsgo0226/Notes",
+      "pr": 52,
+      "sha": "020dec4a0852d4ffe3b6497497f9ebed0e8a29e3",
+      "evidence": "draft-artifact",
+      "execution_eligible": false
+    },
+    {
+      "id": "PHILO-Ω",
+      "repository": "letsgo0226/Notes",
+      "pr": 49,
+      "sha": "f0d6383318673abfce630fd645abe93de4ae565a",
+      "evidence": "draft-artifact",
+      "execution_eligible": false
+    },
+    {
+      "id": "TCC-Ω",
+      "repository": "letsgo0226/The-Ultimate-Sirius-M45-One-Liner",
+      "pr": 91,
+      "sha": "c6be8d56406e2a9a655f375ed96d62eeead03b58",
+      "evidence": "queued-ST37-ST46",
+      "execution_eligible": false
+    },
+    {
+      "id": "MTT-Ω",
+      "repository": "letsgo0226/The-Ultimate-Sirius-M45-One-Liner",
+      "pr": 91,
+      "sha": "c6be8d56406e2a9a655f375ed96d62eeead03b58",
+      "evidence": "queued-ST47-ST56",
+      "execution_eligible": false
+    },
+    {
+      "id": "TT-Ω",
+      "repository": "letsgo0226/Notes",
+      "pr": 55,
+      "sha": "be70ceeee1d07be7e1fa09e9df6b0c00b29bd309",
+      "evidence": "research-family",
+      "execution_eligible": false
+    },
+    {
+      "id": "終極舒曼機",
+      "evidence": "canonical-baseline-unconfirmed",
+      "candidate_sha": "5f1729d2c1a0df9cab09893ce454ff38a11cdaee",
+      "execution_eligible": false
+    }
+  ],
+  "workflows": [
+    {
+      "file": "cosmic_love_tm.yml",
+      "blob_sha": "03f7b6553e2cef14e2a26348de09fda4bcf340dd",
+      "scope": "cron; existing scheduled regression only",
+      "workflow_call": false
+    },
+    {
+      "file": "hsi_three_blue_dispatcher.yml",
+      "blob_sha": "c397f176f79c7697d3b0b525ec560cd40cb1647f",
+      "scope": "main push path / manual; not a GAI entrypoint",
+      "workflow_call": false
+    },
+    {
+      "file": "hsi_solve.yml",
+      "blob_sha": "687cb02401c44006052e081f188378f99449a8c0",
+      "scope": "main push path / manual; isolate from live domains",
+      "workflow_call": false
+    },
+    {
+      "file": "hsi_search.yml",
+      "blob_sha": "afafb2378dd577639e47f5bf9cf015d759b3fe33",
+      "scope": "main push path / manual; test uses localhost fixture; no live access",
+      "workflow_call": false
+    },
+    {
+      "file": "uvcm_cross_kernel.yml",
+      "blob_sha": "46c52630521997627042b047a0db12cf2e3a80e5",
+      "scope": "PR path / manual; finite equivalence",
+      "workflow_call": false
+    },
+    {
+      "file": "uvcm_verify.yml",
+      "blob_sha": "eb9de4fd068fac4f46e5ba8b30d52cddf7746c7f",
+      "scope": "PR path / manual; same-job recovery only",
+      "workflow_call": false
+    }
+  ],
+  "unresolved": [
+    "canonical Schumann baseline",
+    "seed-only or queued adapters",
+    "complete historical reconciliation",
+    "cross-run persistence and trusted pin source",
+    "actual runner/account zero incremental cost",
+    "separate human review"
+  ],
+  "source_policy": "Public GitHub references only. Research provenance is not execution eligibility."
+}

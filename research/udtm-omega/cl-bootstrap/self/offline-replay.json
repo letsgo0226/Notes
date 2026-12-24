@@ -1,0 +1,14 @@
+{
+  "frontier": 8192,
+  "source_sha256": "d6d3a2962791b84d6adcc20cd75c7e706d58d0d271cf0e03282bbce5005a48de",
+  "chain_sha256": "71ed8e2b21f17e17918bab00acdc6ddd1b0469ff13dbf88cb52d859b6fb62801",
+  "checkpoint_sha256": "3683caea127fc87af8cd4af5bafdad3f543b852e662b1f7b2579c483b53cce9e",
+  "counts": {
+    "unknown_pairs": 2133,
+    "refuted_pairs": 4692,
+    "finite_fit_pairs": 1367,
+    "observed_fixed_point_pairs": 2242
+  },
+  "admission": "pending_review",
+  "universal_candidate": "unproven"
+}
