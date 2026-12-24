@@ -1,0 +1,8 @@
+PUTM_ST_Omega_Pure_Minimal.sh 2935 df13845dfa82b9875cbb6d2f22878c46cf1306297243eb4214aa0ff62b4285c6
+PUTM_ST_Omega_Pure_Minimal_Tape.sh 3375 85a75b22c6296f48df327249a93ab3f2d6c18e1db3c228604dbfb790bcbdd1d6
+24 shell/locale exact reconstructions plus second generation passed
+760 signed arithmetic CLI cases, to 385 bits, passed
+recipe-image reconstruction: 21 bytes 100 rows 61 moves
+recipe-image reconstruction: 21 bytes 100 rows 61 moves
+40 arithmetic table replays (constant table across widths/signs); 40 general TM traces
+5 independent tape-plan replays: Gödel, inverse, binding and both diagonal constructors
