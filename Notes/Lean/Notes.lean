@@ -1,3 +1,5 @@
+import Mathlib.RingTheory.RootsOfUnity.Complex
+import Mathlib.Tactic.Ring
 import Mathlib.NumberTheory.Wilson
 import Mathlib.NumberTheory.PrimeCounting
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
@@ -108,8 +110,9 @@ theorem first_at_rank (k : ℕ) :
   by_contra! hlt
   have le := Nat.monotone_primeCounting' (Nat.succ_le_of_lt hlt)
   rw [Nat.primeCounting'_nth_eq] at le
-  unfold Nat.primeCounting at eq
-  omega
+  change Nat.primeCounting' N.succ = k + 1 at eq
+  rw [eq] at le
+  exact Nat.not_succ_le_self k le
 
 -- Notes/3 T1. A decoder on the image gives injectivity, not reverse dynamics.
 theorem code_injective {A B : Type} {E : A → B} {D : B → A}
@@ -145,6 +148,61 @@ theorem even_return (n : ℕ) (c : Config) : step^[2 * n] c = c := by
     change step^[2 * n] (step (step c)) = c
     rw [two_steps, ih]
 
+
+-- Notes/1 §§4,15. The literal complex exponential projector.
+noncomputable def projector (n m : ℕ) : ℂ :=
+  (1 / (n : ℂ)) * ∑ j ∈ Finset.range n,
+    Complex.exp (2 * Real.pi * Complex.I * j * m / n)
+
+theorem projector_eq (n m : ℕ) (hn : n ≠ 0) :
+    projector n m = if n ∣ m then 1 else 0 := by
+  let z := Complex.exp (2 * Real.pi * Complex.I / n)
+  have hz : IsPrimitiveRoot z n := Complex.isPrimitiveRoot_exp n hn
+  have e : projector n m =
+      (1 / (n : ℂ)) * ∑ j ∈ Finset.range n, (z ^ m) ^ j := by
+    unfold projector
+    congr 1
+    refine Finset.sum_congr rfl ?_
+    intro j _
+    unfold z
+    rw [← Complex.exp_nat_mul, ← Complex.exp_nat_mul]
+    congr 1
+    ring
+  rw [e]
+  split_ifs with h
+  · have nz : (n : ℂ) ≠ 0 := by exact_mod_cast hn
+    rw [(hz.pow_eq_one_iff_dvd m).mpr h]
+    simp [nz]
+  · have ne : z ^ m ≠ 1 := mt (hz.pow_eq_one_iff_dvd m).mp h
+    have pow : (z ^ m) ^ n = 1 := by
+      rw [← pow_mul, Nat.mul_comm, pow_mul, hz.pow_eq_one, one_pow]
+    have s : ∑ j ∈ Finset.range n, (z ^ m) ^ j = 0 := by
+      refine eq_zero_of_ne_zero_of_mul_left_eq_zero (sub_ne_zero_of_ne ne.symm) ?_
+      rw [mul_neg_geom_sum, pow, sub_self]
+    rw [s, mul_zero]
+
+theorem exponential_prime (n : ℕ) (hn : 2 ≤ n) :
+    projector n ((n - 1).factorial + 1) = if n.Prime then 1 else 0 := by
+  rw [projector_eq n _ (by omega), ← wilson_iff, and_iff_right hn]
+
+noncomputable def exponentialCount (N : ℕ) : ℂ :=
+  ∑ n ∈ Finset.range (N + 1),
+    if 2 ≤ n then projector n ((n - 1).factorial + 1) else 0
+
+theorem exponential_count (N : ℕ) :
+    exponentialCount N = (Nat.primeCounting N : ℂ) := by
+  rw [← total_eq, total, Nat.cast_sum]
+  refine Finset.sum_congr rfl ?_
+  intro n _
+  by_cases h : 2 ≤ n
+  · by_cases hp : n.Prime <;> simp [h, exponential_prime n h, indicator, hp]
+  · simp [h, wilson]
+
+theorem exponential_first (k : ℕ) :
+    IsLeast {N : ℕ | 2 ≤ N ∧ exponentialCount N = ((k + 1 : ℕ) : ℂ)}
+      (Nat.nth Nat.Prime k) := by
+  simpa only [exponential_count, Nat.cast_inj, total_eq] using first_at_rank k
+
 end Notes
 
 #print axioms Notes.wilson_iff
@@ -163,3 +221,7 @@ end Notes
 #print axioms Notes.always_active
 #print axioms Notes.never_halts
 #print axioms Notes.even_return
+#print axioms Notes.projector_eq
+#print axioms Notes.exponential_prime
+#print axioms Notes.exponential_count
+#print axioms Notes.exponential_first
