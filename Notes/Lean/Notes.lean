@@ -183,7 +183,10 @@ theorem projector_eq (n m : ℕ) (hn : n ≠ 0) :
 
 theorem exponential_prime (n : ℕ) (hn : 2 ≤ n) :
     projector n ((n - 1).factorial + 1) = if n.Prime then 1 else 0 := by
-  rw [projector_eq n _ (by omega), ← wilson_iff, and_iff_right hn]
+  rw [projector_eq n _ (by omega)]
+  have w := wilson_iff n
+  rw [and_iff_right hn] at w
+  simp only [w]
 
 noncomputable def exponentialCount (N : ℕ) : ℂ :=
   ∑ n ∈ Finset.range (N + 1),
@@ -202,6 +205,31 @@ theorem exponential_first (k : ℕ) :
     IsLeast {N : ℕ | 2 ≤ N ∧ exponentialCount N = ((k + 1 : ℕ) : ℂ)}
       (Nat.nth Nat.Prime k) := by
   simpa only [exponential_count, Nat.cast_inj, total_eq] using first_at_rank k
+
+
+-- Notes/1 §1. Quantify over logs of positive naturals.
+theorem log_atom {n : ℕ} (hn : 2 ≤ n) :
+    n.Prime ↔ ∀ a b : ℕ, 0 < a → 0 < b →
+      Real.log a + Real.log b = Real.log n → Real.log a * Real.log b = 0 := by
+  rw [← defect_zero hn]
+  unfold defect
+  rw [Finset.sum_eq_zero_iff_of_nonneg (fun p _ =>
+    mul_nonneg (Real.log_natCast_nonneg p.1) (Real.log_natCast_nonneg p.2))]
+  constructor
+  · intro h a b ha hb e
+    have A : (0 : ℝ) < a := by exact_mod_cast ha
+    have B : (0 : ℝ) < b := by exact_mod_cast hb
+    have N : (0 : ℝ) < n := by exact_mod_cast (show 0 < n by omega)
+    rw [← Real.log_mul A.ne' B.ne'] at e
+    have ab : a * b = n := by exact_mod_cast Real.log_injOn_pos (mul_pos A B) N e
+    exact h (a,b) (Nat.mem_divisorsAntidiagonal.mpr ⟨ab, by omega⟩)
+  · intro h p hp
+    obtain ⟨ha, hb⟩ := Nat.ne_zero_of_mem_divisorsAntidiagonal hp
+    apply h p.1 p.2 (Nat.pos_of_ne_zero ha) (Nat.pos_of_ne_zero hb)
+    have A : (p.1 : ℝ) ≠ 0 := by exact_mod_cast ha
+    have B : (p.2 : ℝ) ≠ 0 := by exact_mod_cast hb
+    rw [← Real.log_mul A B,
+      ← Nat.cast_mul, (Nat.mem_divisorsAntidiagonal.mp hp).1]
 
 end Notes
 
@@ -225,3 +253,4 @@ end Notes
 #print axioms Notes.exponential_prime
 #print axioms Notes.exponential_count
 #print axioms Notes.exponential_first
+#print axioms Notes.log_atom
