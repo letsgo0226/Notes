@@ -1,0 +1,35 @@
+name: Notes Lean ST01
+on:
+  push:
+    branches: [notes-lean-st01]
+    paths: ['Notes/Lean/**', '.github/workflows/notes-lean.yml']
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: leanprover-community/mathlib4
+          ref: v4.19.0
+          path: mathlib
+          persist-credentials: false
+      - name: Install Lean and fetch imported modules
+        working-directory: mathlib
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          export PATH="$HOME/.elan/bin:$PATH"
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          lake exe cache get $(awk '/^import /{print $2}' ../Notes/Lean/Notes.lean)
+      - name: Check proofs and report axioms
+        working-directory: mathlib
+        run: |
+          set -o pipefail
+          lake env lean --version
+          lake env lean -DwarningAsError=true ../Notes/Lean/Notes.lean | tee report.txt
+          ! grep -E 'sorryAx|Lean.ofReduceBool' report.txt
