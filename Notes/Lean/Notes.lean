@@ -43,4 +43,123 @@ theorem two_steps (c : Config) : step (step c) = c := by
   obtain ⟨q, h, t⟩ := c
   cases q <;> simp [step]
 
+
+
+-- Notes/1 §§1–2: ordered factorizations, including both trivial pairs.
+noncomputable def defect (n : ℕ) : ℝ :=
+  ∑ p ∈ n.divisorsAntidiagonal, Real.log p.1 * Real.log p.2
+
+theorem defect_zero {n : ℕ} (hn : 2 ≤ n) : defect n = 0 ↔ n.Prime := by
+  unfold defect
+  rw [Finset.sum_eq_zero_iff_of_nonneg (fun p _ =>
+    mul_nonneg (Real.log_natCast_nonneg p.1) (Real.log_natCast_nonneg p.2))]
+  constructor
+  · intro h
+    refine Nat.prime_def.mpr ⟨hn, ?_⟩
+    rintro a ⟨b, hab⟩
+    have hz : a * b ≠ 0 := by omega
+    obtain ⟨ha, hb⟩ := mul_ne_zero_iff.mp hz
+    have z : Real.log a * Real.log b = 0 :=
+      h (a,b) (Nat.mem_divisorsAntidiagonal.mpr ⟨hab.symm, by omega⟩)
+    rcases mul_eq_zero.mp z with za | zb
+    · left
+      exact_mod_cast Real.eq_one_of_pos_of_log_eq_zero
+        (by exact_mod_cast Nat.pos_of_ne_zero ha) za
+    · have e : b = 1 := by
+        exact_mod_cast Real.eq_one_of_pos_of_log_eq_zero
+          (by exact_mod_cast Nat.pos_of_ne_zero hb) zb
+      right
+      simpa [e] using hab.symm
+  · intro hp p h
+    have e := (Nat.mem_divisorsAntidiagonal.mp h).1
+    rcases hp.eq_one_or_self_of_dvd p.1 ⟨p.2, e.symm⟩ with ha | ha
+    · simp [ha]
+    · have hb : p.2 = 1 := Nat.eq_of_mul_eq_mul_left hp.pos (by rw [mul_one, ← ha]; exact e.trans ha.symm)
+      simp [hb]
+
+theorem defect_wilson {n : ℕ} (h : 2 ≤ n) :
+    defect n = 0 ↔ wilson n = 1 := by
+  simp [defect_zero h, indicator]
+
+def total (N : ℕ) : ℕ := ∑ n ∈ Finset.range (N + 1), wilson n
+
+theorem count_before (N : ℕ) :
+    ∑ n ∈ Finset.range N, wilson n = Nat.primeCounting' N := by
+  unfold Nat.primeCounting'
+  induction N with
+  | zero => simp
+  | succ n ih => rw [Finset.sum_range_succ, ih, Nat.count_succ, indicator]
+
+theorem total_eq (N : ℕ) : total N = Nat.primeCounting N :=
+  count_before (N + 1)
+
+-- Notes/1 §§8–9. Rank k+1 corresponds to index k in mathlib.
+theorem rank (k : ℕ) : total (Nat.nth Nat.Prime k) = k + 1 := by
+  rw [total_eq, Nat.primeCounting, Nat.primeCounting', Nat.count_succ,
+      if_pos (Nat.prime_nth_prime k)]
+  exact congrArg (· + 1) (Nat.primeCounting'_nth_eq k)
+
+theorem first_at_rank (k : ℕ) :
+    IsLeast {N : ℕ | 2 ≤ N ∧ total N = k + 1} (Nat.nth Nat.Prime k) := by
+  refine ⟨⟨(Nat.prime_nth_prime k).two_le, rank k⟩, ?_⟩
+  intro N h
+  have eq := h.2
+  rw [total_eq] at eq
+  by_contra! hlt
+  have le := Nat.monotone_primeCounting' (Nat.succ_le_of_lt hlt)
+  rw [Nat.primeCounting'_nth_eq] at le
+  unfold Nat.primeCounting at eq
+  omega
+
+-- Notes/3 T1. A decoder on the image gives injectivity, not reverse dynamics.
+theorem code_injective {A B : Type} {E : A → B} {D : B → A}
+    (h : Function.LeftInverse D E) : Function.Injective E := h.injective
+
+-- Notes/4. A model of all specified literals agrees at every bit.
+theorem unique_bits {N : ℕ} (b : Fin N → Bool) :
+    ∃! v : Fin N → Bool, ∀ i, v i = b i :=
+  ⟨b, fun _ => rfl, fun _ h => funext h⟩
+
+theorem bit_bound {bytes : ℕ} (h : bytes < 2048) : 8 * bytes ≤ 16376 := by omega
+
+-- Notes/5 B. Explicit halted state is none. Run starts active.
+def tick : Option Config → Option Config := Option.map step
+
+theorem always_active (t : ℕ) (c : Config) :
+    tick^[t] (some c) = some (step^[t] c) := by
+  induction t generalizing c with
+  | zero => rfl
+  | succ t ih =>
+    rw [Function.iterate_succ_apply, Function.iterate_succ_apply]
+    exact ih (step c)
+
+theorem never_halts (t : ℕ) (c : Config) : tick^[t] (some c) ≠ none := by
+  rw [always_active]
+  simp
+
+theorem even_return (n : ℕ) (c : Config) : step^[2 * n] c = c := by
+  induction n with
+  | zero => rfl
+  | succ n ih =>
+    rw [Nat.mul_succ, Function.iterate_add_apply]
+    change step^[2 * n] (step (step c)) = c
+    rw [two_steps, ih]
+
 end Notes
+
+#print axioms Notes.wilson_iff
+#print axioms Notes.indicator
+#print axioms Notes.unique_extension
+#print axioms Notes.two_steps
+#print axioms Notes.defect_zero
+#print axioms Notes.defect_wilson
+#print axioms Notes.count_before
+#print axioms Notes.total_eq
+#print axioms Notes.rank
+#print axioms Notes.first_at_rank
+#print axioms Notes.code_injective
+#print axioms Notes.unique_bits
+#print axioms Notes.bit_bound
+#print axioms Notes.always_active
+#print axioms Notes.never_halts
+#print axioms Notes.even_return
